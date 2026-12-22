@@ -538,6 +538,25 @@
 /* Warning when both scheduled modes are given the same clock time */
 "Day mode and Night mode must start at different times, so the time was moved by one minute." = "Day mode and Night mode must start at different times, so the time was moved by one minute.";
 
+/* Theme Automation: themes in a list take turns every hour, day or week */
+"Rotate themes" = "Rotate themes";
+"Change Theme" = "Change Theme";
+"Every hour" = "Every hour";
+"Every day" = "Every day";
+"Every week" = "Every week";
+"Custom interval" = "Custom interval";
+"Change Every (HH:MM)" = "Change Every (HH:MM)";
+"Change At" = "Change At";
+"Add All Themes" = "Add All Themes";
+"Current theme" = "Current theme";
+"Move up" = "Move up";
+"Move down" = "Move down";
+"Remove from rotation" = "Remove from rotation";
+"Add at least two themes to rotate between them." = "Add at least two themes to rotate between them.";
+"Themes take turns from top to bottom, then start over." = "Themes take turns from top to bottom, then start over.";
+"Themes take turns from top to bottom, then start over. The timer starts when you set it." = "Themes take turns from top to bottom, then start over. The timer starts when you set it.";
+"Themes take turns from top to bottom, then start over. The change happens on the first day of the week." = "Themes take turns from top to bottom, then start over. The change happens on the first day of the week.";
+
 /* Accessibility label for the hour pop-up menu */
 "Hour" = "Hour";
 

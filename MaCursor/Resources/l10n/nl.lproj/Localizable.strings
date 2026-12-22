@@ -525,6 +525,25 @@
 /* Warning when both scheduled modes are given the same clock time */
 "Day mode and Night mode must start at different times, so the time was moved by one minute." = "De dagmodus en de nachtmodus moeten op verschillende tijdstippen beginnen, dus is de tijd met één minuut verschoven.";
 
+/* Theme Automation: themes in a list take turns every hour, day or week */
+"Rotate themes" = "Thema’s afwisselen";
+"Change Theme" = "Thema wijzigen";
+"Every hour" = "Elk uur";
+"Every day" = "Elke dag";
+"Every week" = "Elke week";
+"Custom interval" = "Aangepast interval";
+"Change Every (HH:MM)" = "Wijzigen elke (UU:MM)";
+"Change At" = "Wijzigen om";
+"Add All Themes" = "Alle thema’s toevoegen";
+"Current theme" = "Huidig thema";
+"Move up" = "Omhoog";
+"Move down" = "Omlaag";
+"Remove from rotation" = "Uit de afwisseling verwijderen";
+"Add at least two themes to rotate between them." = "Voeg minstens twee thema’s toe om ze af te wisselen.";
+"Themes take turns from top to bottom, then start over." = "De thema’s wisselen elkaar van boven naar beneden af en beginnen dan opnieuw.";
+"Themes take turns from top to bottom, then start over. The timer starts when you set it." = "De thema’s wisselen elkaar van boven naar beneden af en beginnen dan opnieuw. De timer start zodra je deze instelt.";
+"Themes take turns from top to bottom, then start over. The change happens on the first day of the week." = "De thema’s wisselen elkaar van boven naar beneden af en beginnen dan opnieuw. De wijziging vindt plaats op de eerste dag van de week.";
+
 /* Accessibility label for the hour pop-up menu */
 "Hour" = "Uur";
 

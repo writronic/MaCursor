@@ -41,8 +41,103 @@ func MACAutoSwitchResolveScheduleTheme(_ rules: [Any]?, _ nowMinutes: Int) -> St
     return (passed ?? latest)?.theme
 }
 
+enum MACThemeRotationInterval: String, Codable, CaseIterable {
+    case hour, day, week, custom
+}
+
+/// Turns the clock into a turn number, so the app and the helper agree on the theme without storing when it last changed.
+struct MACThemeRotationClock {
+    let interval: MACThemeRotationInterval
+    let minutes: Int
+    private let customLength: TimeInterval
+    private let customStart: Date
+    private let calendar: Calendar
+
+    init(interval: MACThemeRotationInterval, minutes: Int, customMinutes: Int = 60, customStart: Date? = nil, calendar: Calendar = .current) {
+        self.interval = interval
+        self.customLength = TimeInterval(min(max(customMinutes, 1), 1439) * 60)
+        self.customStart = customStart ?? Date(timeIntervalSinceReferenceDate: 0)
+        self.minutes = min(max(minutes, 0), 1439)
+        var gregorian = Calendar(identifier: .gregorian)
+        gregorian.timeZone = calendar.timeZone
+        gregorian.firstWeekday = calendar.firstWeekday
+        self.calendar = gregorian
+    }
+
+    private func changeTime(onDayOf date: Date) -> Date {
+        let midnight = calendar.startOfDay(for: date)
+        return calendar.nextDate(after: midnight.addingTimeInterval(-1),
+                                 matching: DateComponents(hour: minutes / 60, minute: minutes % 60),
+                                 matchingPolicy: .nextTime, repeatedTimePolicy: .first) ?? midnight
+    }
+
+    /// Lines the hours up with the local clock in time zones that are not a whole number of hours from GMT.
+    private func hourShift(at date: Date) -> TimeInterval {
+        TimeInterval(calendar.timeZone.secondsFromGMT(for: date)) - calendar.timeZone.daylightSavingTimeOffset(for: date)
+    }
+
+    private func dayNumber(of date: Date) -> Int {
+        var utc = Calendar(identifier: .gregorian)
+        utc.timeZone = TimeZone(secondsFromGMT: 0) ?? .current
+        let day = utc.date(from: calendar.dateComponents([.year, .month, .day], from: date)) ?? date
+        return Int((day.timeIntervalSince1970 / 86400).rounded())
+    }
+
+    func period(at date: Date) -> Int {
+        if interval == .custom { return Int((date.timeIntervalSince(customStart) / customLength).rounded(.down)) }
+        if interval == .hour { return Int(((date.timeIntervalSince1970 + hourShift(at: date)) / 3600).rounded(.down)) }
+        let ordinal = dayNumber(of: date)
+        let started = date >= changeTime(onDayOf: date)
+        let day = started ? ordinal : ordinal - 1
+        guard interval == .week else { return day }
+        let weekday = calendar.component(.weekday, from: date) - (started ? 0 : 1)
+        return (day - (weekday - calendar.firstWeekday + 7) % 7) / 7
+    }
+
+    func nextChange(after date: Date) -> Date? {
+        if interval == .custom { return customStart.addingTimeInterval(Double(period(at: date) + 1) * customLength) }
+        if interval == .hour { return Date(timeIntervalSince1970: Double(period(at: date) + 1) * 3600 - hourShift(at: date)) }
+        let current = period(at: date)
+        return (0...8).lazy
+            .compactMap { calendar.date(byAdding: .day, value: $0, to: calendar.startOfDay(for: date)) }
+            .map(changeTime(onDayOf:))
+            .first { $0 > date && period(at: $0) != current }
+    }
+
+    func index(count: Int, offset: Int, anchor: Date?, now: Date) -> Int? {
+        guard count > 0 else { return nil }
+        let turns = period(at: now) - (anchor.map(period(at:)) ?? 0)
+        let index = (offset % count + turns % count) % count
+        return index < 0 ? index + count : index
+    }
+}
+
+func MACAutoSwitchRotatesThemes(_ config: [AnyHashable: Any]?) -> Bool {
+    (config?["rotateThemes"] as? NSNumber)?.boolValue ?? false
+}
+
+private func rotationDate(_ value: Any?) -> Date? {
+    (value as? NSNumber).map { Date(timeIntervalSinceReferenceDate: $0.doubleValue) }
+}
+
+private func rotationClock(_ config: [AnyHashable: Any]?, _ calendar: Calendar) -> MACThemeRotationClock {
+    MACThemeRotationClock(interval: (config?["rotationInterval"] as? String).flatMap(MACThemeRotationInterval.init) ?? .day,
+                          minutes: (config?["rotationMinutes"] as? NSNumber)?.intValue ?? 0,
+                          customMinutes: (config?["rotationCustomMinutes"] as? NSNumber)?.intValue ?? 60,
+                          customStart: rotationDate(config?["rotationCustomStart"]), calendar: calendar)
+}
+
+func MACAutoSwitchResolveRotationTheme(_ config: [AnyHashable: Any]?, _ now: Date, calendar: Calendar = .current) -> String? {
+    let themes = ((config?["rotationThemes"] as? [Any]) ?? []).compactMap(autoSwitchString)
+    let anchor = rotationDate(config?["rotationAnchor"])
+    return rotationClock(config, calendar)
+        .index(count: themes.count, offset: (config?["rotationOffset"] as? NSNumber)?.intValue ?? 0, anchor: anchor, now: now)
+        .map { themes[$0] }
+}
+
 func MACAutoSwitchNextBoundaryDate(_ config: [AnyHashable: Any]?, after now: Date, calendar: Calendar = .current) -> Date? {
     guard (config?["enabled"] as? NSNumber)?.boolValue == true, !MACAutoSwitchMatchesSystemAppearance(config) else { return nil }
+    if MACAutoSwitchRotatesThemes(config) { return rotationClock(config, calendar).nextChange(after: now) }
     return ((config?["scheduleRules"] as? [Any]) ?? []).compactMap(usableScheduleRule).compactMap { rule in
         calendar.nextDate(after: now, matching: DateComponents(hour: rule.minutes / 60, minute: rule.minutes % 60),
                           matchingPolicy: .nextTime)
@@ -84,9 +179,10 @@ func MACAutoSwitchThemeForAppearance(_ config: [AnyHashable: Any]?, _ isDark: Bo
     autoSwitchString(config?[isDark ? "darkThemeIdentifier" : "lightThemeIdentifier"])
 }
 
-func MACAutoSwitchResolveThemeIdentifier(_ config: [AnyHashable: Any]?, _ nowMinutes: Int, isDark: Bool) -> String? {
+func MACAutoSwitchResolveThemeIdentifier(_ config: [AnyHashable: Any]?, _ nowMinutes: Int, isDark: Bool, now: Date = Date()) -> String? {
     guard (config?["enabled"] as? NSNumber)?.boolValue == true else { return nil }
     if MACAutoSwitchMatchesSystemAppearance(config) { return MACAutoSwitchThemeForAppearance(config, isDark) }
+    if MACAutoSwitchRotatesThemes(config) { return MACAutoSwitchResolveRotationTheme(config, now) }
     return MACAutoSwitchResolveScheduleTheme(config?["scheduleRules"] as? [Any], nowMinutes)
 }
 

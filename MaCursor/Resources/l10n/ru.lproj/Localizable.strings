@@ -525,6 +525,25 @@
 /* Warning when both scheduled modes are given the same clock time */
 "Day mode and Night mode must start at different times, so the time was moved by one minute." = "Дневной и ночной режимы должны начинаться в разное время, поэтому время было сдвинуто на одну минуту.";
 
+/* Theme Automation: themes in a list take turns every hour, day or week */
+"Rotate themes" = "Чередовать темы";
+"Change Theme" = "Менять тему";
+"Every hour" = "Каждый час";
+"Every day" = "Каждый день";
+"Every week" = "Каждую неделю";
+"Custom interval" = "Свой интервал";
+"Change Every (HH:MM)" = "Менять каждые (ЧЧ:ММ)";
+"Change At" = "Время смены";
+"Add All Themes" = "Добавить все темы";
+"Current theme" = "Текущая тема";
+"Move up" = "Переместить вверх";
+"Move down" = "Переместить вниз";
+"Remove from rotation" = "Убрать из чередования";
+"Add at least two themes to rotate between them." = "Добавьте хотя бы две темы, чтобы чередовать их.";
+"Themes take turns from top to bottom, then start over." = "Темы сменяются сверху вниз, затем всё начинается сначала.";
+"Themes take turns from top to bottom, then start over. The timer starts when you set it." = "Темы сменяются сверху вниз, затем всё начинается сначала. Отсчёт начинается после настройки.";
+"Themes take turns from top to bottom, then start over. The change happens on the first day of the week." = "Темы сменяются сверху вниз, затем всё начинается сначала. Смена происходит в первый день недели.";
+
 /* Accessibility label for the hour pop-up menu */
 "Hour" = "Час";
 

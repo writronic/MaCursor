@@ -525,6 +525,25 @@
 /* Warning when both scheduled modes are given the same clock time */
 "Day mode and Night mode must start at different times, so the time was moved by one minute." = "Les modes Jour et Nuit doivent démarrer à des heures différentes ; l’heure a donc été décalée d’une minute.";
 
+/* Theme Automation: themes in a list take turns every hour, day or week */
+"Rotate themes" = "Alterner les thèmes";
+"Change Theme" = "Changer de thème";
+"Every hour" = "Toutes les heures";
+"Every day" = "Tous les jours";
+"Every week" = "Toutes les semaines";
+"Custom interval" = "Intervalle personnalisé";
+"Change Every (HH:MM)" = "Changer toutes les (HH:MM)";
+"Change At" = "Changer à";
+"Add All Themes" = "Ajouter tous les thèmes";
+"Current theme" = "Thème actuel";
+"Move up" = "Monter";
+"Move down" = "Descendre";
+"Remove from rotation" = "Retirer de la rotation";
+"Add at least two themes to rotate between them." = "Ajoutez au moins deux thèmes pour les alterner.";
+"Themes take turns from top to bottom, then start over." = "Les thèmes se succèdent de haut en bas, puis recommencent.";
+"Themes take turns from top to bottom, then start over. The timer starts when you set it." = "Les thèmes se succèdent de haut en bas, puis recommencent. Le minuteur démarre lorsque vous le réglez.";
+"Themes take turns from top to bottom, then start over. The change happens on the first day of the week." = "Les thèmes se succèdent de haut en bas, puis recommencent. Le changement a lieu le premier jour de la semaine.";
+
 /* Accessibility label for the hour pop-up menu */
 "Hour" = "Heure";
 

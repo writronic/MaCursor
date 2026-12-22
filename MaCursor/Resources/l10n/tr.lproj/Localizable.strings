@@ -525,6 +525,25 @@
 /* Warning when both scheduled modes are given the same clock time */
 "Day mode and Night mode must start at different times, so the time was moved by one minute." = "Gündüz modu ve Gece modu farklı saatlerde başlamalıdır, bu nedenle saat bir dakika kaydırıldı.";
 
+/* Theme Automation: themes in a list take turns every hour, day or week */
+"Rotate themes" = "Temaları dönüşümlü kullan";
+"Change Theme" = "Temayı değiştir";
+"Every hour" = "Her saat";
+"Every day" = "Her gün";
+"Every week" = "Her hafta";
+"Custom interval" = "Özel aralık";
+"Change Every (HH:MM)" = "Değiştirme aralığı (SS:DD)";
+"Change At" = "Değişim saati";
+"Add All Themes" = "Tüm temaları ekle";
+"Current theme" = "Geçerli tema";
+"Move up" = "Yukarı taşı";
+"Move down" = "Aşağı taşı";
+"Remove from rotation" = "Dönüşümden çıkar";
+"Add at least two themes to rotate between them." = "Dönüşümlü kullanmak için en az iki tema ekleyin.";
+"Themes take turns from top to bottom, then start over." = "Temalar yukarıdan aşağıya sırayla kullanılır, ardından başa dönülür.";
+"Themes take turns from top to bottom, then start over. The timer starts when you set it." = "Temalar yukarıdan aşağıya sırayla kullanılır, ardından başa dönülür. Zamanlayıcı ayarladığınızda başlar.";
+"Themes take turns from top to bottom, then start over. The change happens on the first day of the week." = "Temalar yukarıdan aşağıya sırayla kullanılır, ardından başa dönülür. Değişim haftanın ilk günü gerçekleşir.";
+
 /* Accessibility label for the hour pop-up menu */
 "Hour" = "Saat";
 

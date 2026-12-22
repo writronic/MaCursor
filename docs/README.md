@@ -129,13 +129,15 @@ Change either one and MaCursor reapplies your theme straight away.
 
 ### Theme Automation
 
-Let MaCursor change your cursor theme on its own, either on a schedule or with your Mac's appearance:
+Let MaCursor change your cursor theme on its own, on a schedule, in rotation, or with your Mac's appearance:
 
 1. On the **Overview**, open **Theme Automation** and turn it on.
-2. **To switch on a schedule**, leave **Match system appearance** off. Pick **AM/PM** or **24 hours** as your time format, then set a start time and a theme for **Day mode** and for **Night mode**. MaCursor switches at those times and keeps that theme until the next one. The two modes must start at different times.
+2. **To switch on a schedule**, leave **Match system appearance** and **Rotate themes** off. Pick **AM/PM** or **24 hours** as your time format, then set a start time and a theme for **Day mode** and for **Night mode**. MaCursor switches at those times and keeps that theme until the next one. The two modes must start at different times.
 3. **To follow your Mac instead of the clock**, turn on **Match system appearance**, then pick a theme for **Light Appearance** and for **Dark Appearance**. Your cursor changes whenever the system appearance does.
 
-Steps 2 and 3 are alternatives, not both: turning on **Match system appearance** replaces the Day and Night rows with the two appearance rows.
+4. **To rotate through a list of themes**, turn on **Rotate themes**, choose **Every hour**, **Every day**, **Every week** or **Custom interval**, and use **Add Theme** to build the list. Themes take turns from top to bottom, then start over, and a checkmark shows whose turn it is. The arrows change the order. For daily and weekly changes, **Change At** sets the time; weekly changes happen on the first day of the week. **Custom interval** changes the theme every so many hours and minutes, from 00:01 to 23:59, counted from when you set it. If your Mac was asleep at that time, the theme changes when it wakes.
+
+Steps 2, 3 and 4 are alternatives: only one of them is active at a time.
 
 ### Per-App Themes
 

@@ -141,6 +141,14 @@ struct AutoSwitchConfig: Codable, Equatable {
     var darkThemeIdentifier: String?
     var scheduleRules: [ScheduleRule]
     var appRules: [AppRule]
+    var rotateThemes = false
+    var rotationThemes: [String] = []
+    var rotationInterval = MACThemeRotationInterval.day
+    var rotationMinutes = 0
+    var rotationCustomMinutes = 60
+    var rotationCustomStart: Date?
+    var rotationAnchor: Date?
+    var rotationOffset = 0
 
     init(enabled: Bool = false,
          use24HourTime: Bool = AutoSwitchConfig.systemPrefers24HourTime(),
@@ -171,6 +179,14 @@ struct AutoSwitchConfig: Codable, Equatable {
         darkThemeIdentifier = try container.decodeIfPresent(String.self, forKey: .darkThemeIdentifier)
         scheduleRules = try container.decodeIfPresent([ScheduleRule].self, forKey: .scheduleRules) ?? []
         appRules = try container.decodeIfPresent([AppRule].self, forKey: .appRules) ?? []
+        rotateThemes = try container.decodeIfPresent(Bool.self, forKey: .rotateThemes) ?? false
+        rotationThemes = try container.decodeIfPresent([String].self, forKey: .rotationThemes) ?? []
+        rotationInterval = (try? container.decode(MACThemeRotationInterval.self, forKey: .rotationInterval)) ?? .day
+        rotationMinutes = try container.decodeIfPresent(Int.self, forKey: .rotationMinutes) ?? 0
+        rotationCustomMinutes = try container.decodeIfPresent(Int.self, forKey: .rotationCustomMinutes) ?? 60
+        rotationCustomStart = try container.decodeIfPresent(Date.self, forKey: .rotationCustomStart)
+        rotationAnchor = try container.decodeIfPresent(Date.self, forKey: .rotationAnchor)
+        rotationOffset = try container.decodeIfPresent(Int.self, forKey: .rotationOffset) ?? 0
     }
 
     static func systemPrefers24HourTime(locale: Locale = .current) -> Bool {
@@ -223,6 +239,12 @@ struct AutoSwitchConfig: Codable, Equatable {
                                                             avoiding: day.startMinutes)
         scheduleRules = [day, night]
 
+        if matchSystemAppearance { rotateThemes = false }
+        rotationMinutes = TimeOfDay.clamp(rotationMinutes)
+        rotationCustomMinutes = max(1, TimeOfDay.clamp(rotationCustomMinutes))
+        var seenThemes = Set<String>()
+        rotationThemes = rotationThemes.filter { !$0.isEmpty && seenThemes.insert($0).inserted }
+
         var seenBundles = Set<String>()
         appRules = appRules.filter { rule in
             guard let bundle = rule.bundleIdentifier, !bundle.isEmpty else { return false }
@@ -244,6 +266,37 @@ struct AutoSwitchConfig: Codable, Equatable {
 
     mutating func removeAppRule(id: UUID) {
         appRules.removeAll { $0.id == id }
+    }
+
+    func currentRotationIndex(now: Date = Date()) -> Int? {
+        MACThemeRotationClock(interval: rotationInterval, minutes: rotationMinutes,
+                              customMinutes: rotationCustomMinutes, customStart: rotationCustomStart)
+            .index(count: rotationThemes.count, offset: rotationOffset, anchor: rotationAnchor, now: now)
+    }
+
+    /// Changes the rotation without skipping ahead: the theme whose turn it is keeps its turn, wherever it ends up in the list.
+    mutating func editRotation(now: Date = Date(), _ change: (inout AutoSwitchConfig) -> Void) {
+        let index = currentRotationIndex(now: now)
+        let theme = index.map { rotationThemes[$0] }
+        let timing = (rotationInterval, rotationCustomMinutes)
+        change(&self)
+        if timing != (rotationInterval, rotationCustomMinutes) { restartCustomTimer(now: now) }
+        rotationOffset = theme.flatMap { rotationThemes.firstIndex(of: $0) } ?? index ?? 0
+        rotationAnchor = now
+    }
+
+    /// Whole seconds keep the change times exact.
+    private mutating func restartCustomTimer(now: Date) {
+        rotationCustomStart = Date(timeIntervalSinceReferenceDate: now.timeIntervalSinceReferenceDate.rounded(.down))
+    }
+
+    mutating func setRotateThemes(_ on: Bool, now: Date = Date()) {
+        rotateThemes = on
+        guard on else { return }
+        matchSystemAppearance = false
+        rotationOffset = 0
+        rotationAnchor = now
+        restartCustomTimer(now: now)
     }
 
     static func counterpart(of role: ScheduleRole) -> ScheduleRole {
@@ -268,6 +321,13 @@ struct AutoSwitchConfig: Codable, Equatable {
         if let newIdentifier {
             for index in scheduleRules.indices where scheduleRules[index].themeIdentifier == oldIdentifier {
                 scheduleRules[index].themeIdentifier = newIdentifier
+            }
+        }
+        if let index = rotationThemes.firstIndex(of: oldIdentifier) {
+            if let newIdentifier, !rotationThemes.contains(newIdentifier) {
+                rotationThemes[index] = newIdentifier
+            } else {
+                editRotation { $0.rotationThemes.remove(at: index) }
             }
         }
         for index in appRules.indices where appRules[index].themeIdentifier == oldIdentifier {

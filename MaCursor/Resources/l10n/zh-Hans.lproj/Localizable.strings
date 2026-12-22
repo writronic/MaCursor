@@ -525,6 +525,25 @@
 /* Warning when both scheduled modes are given the same clock time */
 "Day mode and Night mode must start at different times, so the time was moved by one minute." = "日间模式和夜间模式必须在不同时间开始，因此将时间调整了一分钟。";
 
+/* Theme Automation: themes in a list take turns every hour, day or week */
+"Rotate themes" = "轮换主题";
+"Change Theme" = "更换主题";
+"Every hour" = "每小时";
+"Every day" = "每天";
+"Every week" = "每周";
+"Custom interval" = "自定义间隔";
+"Change Every (HH:MM)" = "更换间隔（HH:MM）";
+"Change At" = "更换时间";
+"Add All Themes" = "添加所有主题";
+"Current theme" = "当前主题";
+"Move up" = "上移";
+"Move down" = "下移";
+"Remove from rotation" = "从轮换中移除";
+"Add at least two themes to rotate between them." = "请至少添加两个主题以进行轮换。";
+"Themes take turns from top to bottom, then start over." = "主题从上到下依次轮换，然后重新开始。";
+"Themes take turns from top to bottom, then start over. The timer starts when you set it." = "主题从上到下依次轮换，然后重新开始。计时从设置时开始。";
+"Themes take turns from top to bottom, then start over. The change happens on the first day of the week." = "主题从上到下依次轮换，然后重新开始。每周的第一天进行更换。";
+
 /* Accessibility label for the hour pop-up menu */
 "Hour" = "小时";
 

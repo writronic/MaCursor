@@ -525,6 +525,25 @@
 /* Warning when both scheduled modes are given the same clock time */
 "Day mode and Night mode must start at different times, so the time was moved by one minute." = "デイモードとナイトモードは異なる時刻に開始する必要があるため、時刻を 1 分ずらしました。";
 
+/* Theme Automation: themes in a list take turns every hour, day or week */
+"Rotate themes" = "テーマを順番に切り替える";
+"Change Theme" = "テーマを変更";
+"Every hour" = "1 時間ごと";
+"Every day" = "毎日";
+"Every week" = "毎週";
+"Custom interval" = "カスタム間隔";
+"Change Every (HH:MM)" = "変更間隔（HH:MM）";
+"Change At" = "変更時刻";
+"Add All Themes" = "すべてのテーマを追加";
+"Current theme" = "現在のテーマ";
+"Move up" = "上に移動";
+"Move down" = "下に移動";
+"Remove from rotation" = "ローテーションから削除";
+"Add at least two themes to rotate between them." = "順番に切り替えるには、テーマを 2 つ以上追加してください。";
+"Themes take turns from top to bottom, then start over." = "テーマは上から順に切り替わり、最後まで進むと最初に戻ります。";
+"Themes take turns from top to bottom, then start over. The timer starts when you set it." = "テーマは上から順に切り替わり、最後まで進むと最初に戻ります。タイマーは設定した時点から始まります。";
+"Themes take turns from top to bottom, then start over. The change happens on the first day of the week." = "テーマは上から順に切り替わり、最後まで進むと最初に戻ります。週の最初の日に切り替わります。";
+
 /* Accessibility label for the hour pop-up menu */
 "Hour" = "時";
 

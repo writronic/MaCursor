@@ -34,6 +34,7 @@ struct CursorSettingsView: View {
     @ObservedObject private var helperManager = HelperToolManager.shared
     @State private var autoSwitch: AutoSwitchConfig = AutoSwitchConfig.load()
     @State private var showTimeCollisionNotice = false
+    @State private var rotationNow = Date()
     @State private var showDuplicateAppNotice = false
 
     @State private var focusFollowsMouse: FocusFollowsMouseConfig = FocusFollowsMouseConfig.load()
@@ -80,6 +81,10 @@ struct CursorSettingsView: View {
         }
         .onReceive(DistributedNotificationCenter.default().publisher(for: .MACAutoSwitchDidChange)) { _ in
             autoSwitch = AutoSwitchConfig.load()
+            rotationNow = Date()
+        }
+        .onReceive(DistributedNotificationCenter.default().publisher(for: .MACAutoSwitchAppliedThemeDidChange)) { _ in
+            rotationNow = Date()
         }
         .onReceive(DistributedNotificationCenter.default().publisher(for: .MACFocusFollowsMouseDidChange)) { _ in
             focusFollowsMouse = FocusFollowsMouseConfig.load()
@@ -285,7 +290,12 @@ struct CursorSettingsView: View {
                     Toggle("Match system appearance", isOn: matchAppearanceBinding)
                         .searchAnchor("atMatch")
 
-                    if autoSwitch.matchSystemAppearance {
+                    Toggle("Rotate themes", isOn: rotateThemesBinding)
+                        .searchAnchor("atRotate")
+
+                    if autoSwitch.rotateThemes {
+                        themeRotationRows
+                    } else if autoSwitch.matchSystemAppearance {
                         ForEach(AppearanceRole.allCases) { role in
                             HStack(spacing: 10) {
                                 Label(role.label, systemImage: role.icon)
@@ -308,15 +318,7 @@ struct CursorSettingsView: View {
                             .searchAnchor("at.\(role.rawValue)")
                         }
                     } else {
-                        Picker("Time Format", selection: $autoSwitch.use24HourTime) {
-                            Text("AM/PM").tag(false)
-                            Text("24 hours").tag(true)
-                        }
-                        .pickerStyle(.radioGroup)
-                        .onChangeCompat(of: autoSwitch.use24HourTime) { _ in
-                            autoSwitch.save()
-                        }
-                        .searchAnchor("atTime")
+                        timeFormatPicker
 
                         ForEach(ScheduleRole.allCases) { role in
                             HStack(spacing: 10) {
@@ -371,6 +373,145 @@ struct CursorSettingsView: View {
                 }
             }
         }
+    }
+
+    private var timeFormatPicker: some View {
+        Picker("Time Format", selection: $autoSwitch.use24HourTime) {
+            Text("AM/PM").tag(false)
+            Text("24 hours").tag(true)
+        }
+        .pickerStyle(.radioGroup)
+        .onChangeCompat(of: autoSwitch.use24HourTime) { _ in
+            autoSwitch.save()
+        }
+        .searchAnchor("atTime")
+    }
+
+    @ViewBuilder
+    private var themeRotationRows: some View {
+        Picker("Change Theme", selection: rotationBinding(\.rotationInterval)) {
+            Text("Every hour").tag(MACThemeRotationInterval.hour)
+            Text("Every day").tag(MACThemeRotationInterval.day)
+            Text("Every week").tag(MACThemeRotationInterval.week)
+            Text("Custom interval").tag(MACThemeRotationInterval.custom)
+        }
+        .searchAnchor("atEvery")
+
+        if autoSwitch.rotationInterval == .custom {
+            HStack(spacing: 10) {
+                Text("Change Every (HH:MM)")
+                Spacer(minLength: 6)
+                TimeOfDayField(minutes: customIntervalBinding, use24Hour: true)
+            }
+        } else if autoSwitch.rotationInterval != .hour {
+            timeFormatPicker
+
+            HStack(spacing: 10) {
+                Text("Change At")
+                Spacer(minLength: 6)
+                TimeOfDayField(minutes: rotationBinding(\.rotationMinutes), use24Hour: autoSwitch.use24HourTime)
+            }
+        }
+
+        let current = autoSwitch.currentRotationIndex(now: rotationNow)
+        ForEach(Array(autoSwitch.rotationThemes.enumerated()), id: \.element) { index, identifier in
+            rotationRow(identifier, at: index, isCurrent: index == current)
+        }
+
+        Menu("Add Theme") {
+            ForEach(themesOutsideRotation) { theme in
+                Button(theme.name) { editRotation { $0.rotationThemes.append(theme.id) } }
+            }
+            Divider()
+            Button("Add All Themes") {
+                let identifiers = themesOutsideRotation.map(\.id)
+                editRotation { $0.rotationThemes += identifiers }
+            }
+        }
+        .fixedSize()
+        .disabled(themesOutsideRotation.isEmpty)
+
+        Group {
+            if autoSwitch.rotationThemes.count < 2 {
+                Text("Add at least two themes to rotate between them.")
+            } else if autoSwitch.rotationInterval == .week {
+                Text("Themes take turns from top to bottom, then start over. The change happens on the first day of the week.")
+            } else if autoSwitch.rotationInterval == .custom {
+                Text("Themes take turns from top to bottom, then start over. The timer starts when you set it.")
+            } else {
+                Text("Themes take turns from top to bottom, then start over.")
+            }
+        }
+        .font(.caption)
+        .foregroundStyle(.secondary)
+    }
+
+    private func rotationRow(_ identifier: String, at index: Int, isCurrent: Bool) -> some View {
+        HStack(spacing: 10) {
+            Image(systemName: "checkmark")
+                .opacity(isCurrent ? 1 : 0)
+                .accessibilityLabel("Current theme")
+                .accessibilityHidden(!isCurrent)
+
+            Text(library.theme(withId: identifier)?.name ?? identifier)
+                .lineLimit(1)
+                .truncationMode(.middle)
+                .frame(maxWidth: .infinity, alignment: .leading)
+
+            Button { editRotation { $0.rotationThemes.swapAt(index, index - 1) } } label: {
+                Image(systemName: "chevron.up")
+            }
+            .buttonStyle(.borderless)
+            .disabled(index == 0)
+            .accessibilityLabel("Move up")
+
+            Button { editRotation { $0.rotationThemes.swapAt(index, index + 1) } } label: {
+                Image(systemName: "chevron.down")
+            }
+            .buttonStyle(.borderless)
+            .disabled(index == autoSwitch.rotationThemes.count - 1)
+            .accessibilityLabel("Move down")
+
+            Button { editRotation { $0.rotationThemes.removeAll { $0 == identifier } } } label: {
+                Image(systemName: "minus.circle.fill")
+                    .foregroundStyle(.secondary)
+            }
+            .buttonStyle(.borderless)
+            .accessibilityLabel("Remove from rotation")
+        }
+    }
+
+    private var themesOutsideRotation: [CursorThemeModel] {
+        library.cursorThemes.filter { !autoSwitch.rotationThemes.contains($0.id) }
+    }
+
+    private func editRotation(_ change: (inout AutoSwitchConfig) -> Void) {
+        rotationNow = Date()
+        autoSwitch.editRotation(now: rotationNow, change)
+        autoSwitch.save()
+    }
+
+    private func rotationBinding<Value>(_ field: WritableKeyPath<AutoSwitchConfig, Value>) -> Binding<Value> {
+        Binding(
+            get: { autoSwitch[keyPath: field] },
+            set: { newValue in editRotation { $0[keyPath: field] = newValue } }
+        )
+    }
+
+    private var customIntervalBinding: Binding<Int> {
+        let stored = rotationBinding(\.rotationCustomMinutes)
+        return Binding(get: { stored.wrappedValue }, set: { stored.wrappedValue = max(1, $0) })
+    }
+
+    private var rotateThemesBinding: Binding<Bool> {
+        Binding(
+            get: { autoSwitch.rotateThemes },
+            set: { newValue in
+                rotationNow = Date()
+                autoSwitch.setRotateThemes(newValue, now: rotationNow)
+                autoSwitch.save()
+            }
+        )
     }
 
     private var ffmUsable: Bool {
@@ -467,6 +608,7 @@ struct CursorSettingsView: View {
             set: { newValue in
                 autoSwitch.matchSystemAppearance = newValue
                 if newValue {
+                    autoSwitch.rotateThemes = false
                     autoSwitch.seedAppearanceThemesIfNeeded()
                 }
                 autoSwitch.save()
