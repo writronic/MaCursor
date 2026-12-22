@@ -1,0 +1,3 @@
+"NSAppleEventsUsageDescription" = "這可讓 Finder 工具列中的 MaCursor 按鈕在 iCloud 檔案夾中運作，並讓你的「游標手勢」執行控制其他 App 的工序指令。";
+"NSScreenCaptureUsageDescription" = "「游標翻譯」會讀取框架中的文字，文字只會傳送到你選擇的翻譯服務。「游標截圖」會在你要求時拍攝螢幕圖片，圖片只會留在你的 Mac 上。「游標強調」會在放大鏡開啟時放大游標周圍的螢幕，不會儲存任何內容。";
+"NSDesktopFolderUsageDescription" = "「游標截圖」會在你要求時將圖片儲存到桌面。";

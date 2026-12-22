@@ -27,7 +27,7 @@ Tips for your pull request:
 
 ## Translations
 
-MaCursor supports 10 languages. To add or improve a translation:
+MaCursor supports 12 languages. To add or improve a translation:
 
 1. Navigate to `MaCursor/Resources/l10n/`.
 2. Find the `.lproj` folder for your language (or create one).

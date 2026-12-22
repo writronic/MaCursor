@@ -63,7 +63,7 @@ Requires **macOS 13 Ventura** or later.
 
 - **Cursor Shadow** — A soft shadow under the pointer
 - **Light / Dark / System Appearance** — Full appearance mode control
-- **11 Languages** — English, Deutsch, Español, Français, Nederlands, Polski, Русский, Türkçe, 日本語, 简体中文, العربية
+- **12 Languages** — English, Deutsch, Español, Français, Nederlands, Polski, Русский, Türkçe, 日本語, 简体中文, 繁體中文, العربية
 
 ### System
 
@@ -206,7 +206,7 @@ Search existing issues before opening a new one. Use the Bug Report or Feature R
 
 ### Localization
 
-MaCursor supports 11 languages. Translation files are located in `MaCursor/Resources/l10n/` — each language has its own `.lproj/Localizable.strings` file. Pull requests for new or improved translations are welcome.
+MaCursor supports 12 languages. Translation files are located in `MaCursor/Resources/l10n/` — each language has its own `.lproj/Localizable.strings` file. Pull requests for new or improved translations are welcome.
 
 ### Cursor Themes
 

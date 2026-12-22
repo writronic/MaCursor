@@ -271,6 +271,7 @@
 		4AFBB8D084D15244D7FABF1F /* SettingsFileWindow.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SettingsFileWindow.swift; path = SwiftUI/Views/SettingsFileWindow.swift; sourceTree = "<group>"; };
 		4B35E1828BA082BA61A49C5B /* MaCursor-Prefix.pch */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "MaCursor-Prefix.pch"; sourceTree = "<group>"; };
 		4C1387CC7D903D4649189FE6 /* zh-Hans */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		4C1387CC7D903D4649189FE7 /* zh-Hant */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "zh-Hant.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
 		4CE928E43730D5BEECFA6DEF /* CursorSettingsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CursorSettingsView.swift; path = SwiftUI/Views/CursorSettingsView.swift; sourceTree = "<group>"; };
 		4D16FCD3F6340A86048549AA /* pl */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = pl; path = pl.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		504BFF22761DC61FCD6C0448 /* SlotImageImporter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SlotImageImporter.swift; path = SwiftUI/Services/SlotImageImporter.swift; sourceTree = "<group>"; };
@@ -390,6 +391,7 @@
 		EE11002200110011 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = Resources/l10n/en.lproj/Localizable.strings; sourceTree = "<group>"; };
 		EE11003300110011 /* nl */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = nl; path = Resources/l10n/nl.lproj/Localizable.strings; sourceTree = "<group>"; };
 		EE11004400110011 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "Resources/l10n/zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		EE1100DD00110011 /* zh-Hant */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "Resources/l10n/zh-Hant.lproj/Localizable.strings"; sourceTree = "<group>"; };
 		EE11005500110011 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = Resources/l10n/fr.lproj/Localizable.strings; sourceTree = "<group>"; };
 		EE11006600110011 /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = Resources/l10n/de.lproj/Localizable.strings; sourceTree = "<group>"; };
 		EE11007700110011 /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = Resources/l10n/ru.lproj/Localizable.strings; sourceTree = "<group>"; };
@@ -818,6 +820,7 @@
 				Base,
 				nl,
 				"zh-Hans",
+				"zh-Hant",
 				fr,
 				de,
 				ru,
@@ -1081,6 +1084,7 @@
 				248CA63A44FD8CEB3D3BF35E /* nl */,
 				04E3D72F9C2898B5A8735B4B /* ja */,
 				4C1387CC7D903D4649189FE6 /* zh-Hans */,
+				4C1387CC7D903D4649189FE7 /* zh-Hant */,
 				7EC30C4870D0493722BA7786 /* ar */,
 				4D16FCD3F6340A86048549AA /* pl */,
 			);
@@ -1093,6 +1097,7 @@
 				EE11002200110011 /* en */,
 				EE11003300110011 /* nl */,
 				EE11004400110011 /* zh-Hans */,
+				EE1100DD00110011 /* zh-Hant */,
 				EE11005500110011 /* fr */,
 				EE11006600110011 /* de */,
 				EE11007700110011 /* ru */,
