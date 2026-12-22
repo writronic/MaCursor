@@ -32,7 +32,7 @@ enum MainSearch {
         + rows(.themes, [(nil, galleryAnchor, "Theme Gallery")])
         + rows(.cursor,[(0, "scale", "Cursor Scale"), (0, "tahoe", "Hide Tahoe cursors"), (0, "hand", "Mouse Hand"),
                          (0, "shadow", "Cursor Shadow"), (1, "perApp", "Per-App Themes"), (1, "perAddApp", "Add App…"), (2, "autoTheme", "Theme Automation"),
-                         (2, "atMatch", "Match system appearance"), (2, "at.light", "Light Appearance"), (2, "at.dark", "Dark Appearance"),
+                         (2, "atMatch", "Match system appearance"), (2, "atRotate", "Rotate themes"), (2, "atEvery", "Change Theme"), (2, "at.light", "Light Appearance"), (2, "at.dark", "Dark Appearance"),
                          (2, "atTime", "Time Format"), (2, "at.day", "Day mode"), (2, "at.night", "Night mode"),
                          (3, "ffm", "Focus on Hover"), (4, "shaker", "Cursor Shaker"), (4, "shStart", "Start After"), (4, "shClick", "Click"),
                          (4, "shScroll", "Scroll"), (4, "shTabs", "Switch Tabs"), (4, "shDim", "Dim the Screen"), (4, "shStop", "Stop After"),

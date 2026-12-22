@@ -49,7 +49,7 @@ Requires **macOS 13 Ventura** or later.
 
 - **One-Click Apply** — One double-click on a theme replaces every system cursor
 - **Global Hotkeys** — Assign keyboard shortcuts to favorite themes for instant switching from anywhere
-- **Theme Automation** — Your cursor changes itself on a Day and Night schedule, or follows the system appearance and switches with Light and Dark mode
+- **Theme Automation** — Your cursor changes itself on a Day and Night schedule, rotates through a list of themes every hour, day, week or custom interval, or follows the system appearance and switches with Light and Dark mode
 
 ### Editor
 

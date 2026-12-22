@@ -525,6 +525,25 @@
 /* Warning when both scheduled modes are given the same clock time */
 "Day mode and Night mode must start at different times, so the time was moved by one minute." = "يجب أن يبدأ الوضع النهاري والوضع الليلي في أوقات مختلفة، لذا تم تغيير الوقت بمقدار دقيقة واحدة.";
 
+/* Theme Automation: themes in a list take turns every hour, day or week */
+"Rotate themes" = "تدوير السمات";
+"Change Theme" = "تغيير السمة";
+"Every hour" = "كل ساعة";
+"Every day" = "كل يوم";
+"Every week" = "كل أسبوع";
+"Custom interval" = "فاصل زمني مخصص";
+"Change Every (HH:MM)" = "التغيير كل (HH:MM)";
+"Change At" = "وقت التغيير";
+"Add All Themes" = "إضافة كل السمات";
+"Current theme" = "السمة الحالية";
+"Move up" = "نقل لأعلى";
+"Move down" = "نقل لأسفل";
+"Remove from rotation" = "إزالة من التدوير";
+"Add at least two themes to rotate between them." = "أضف سمتين على الأقل للتبديل بينهما.";
+"Themes take turns from top to bottom, then start over." = "تتناوب السمات من الأعلى إلى الأسفل، ثم تبدأ من جديد.";
+"Themes take turns from top to bottom, then start over. The timer starts when you set it." = "تتناوب السمات من الأعلى إلى الأسفل، ثم تبدأ من جديد. يبدأ المؤقت عند ضبطه.";
+"Themes take turns from top to bottom, then start over. The change happens on the first day of the week." = "تتناوب السمات من الأعلى إلى الأسفل، ثم تبدأ من جديد. يحدث التغيير في أول يوم من الأسبوع.";
+
 /* Accessibility label for the hour pop-up menu */
 "Hour" = "الساعة";
 
