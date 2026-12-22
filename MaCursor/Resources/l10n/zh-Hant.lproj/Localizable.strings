@@ -1,0 +1,2450 @@
+/*
+  Localizable.strings
+  MaCursor
+
+  Chinese (Traditional)
+  https://github.com/writronic/MaCursor
+*/
+
+/* Format: cursor scale value (e.g. "1.00×") */
+"%.2f×" = "%.2f×";
+
+/* Format: cursor dimensions (width × height) */
+"%lld × %lld" = "%1$lld × %2$lld";
+
+/* Format: cursor count in theme */
+"%lld cursors" = "%lld 個游標";
+
+/* Format: additional cursor count overflow */
+"+%lld" = "+%lld";
+
+/* Settings tab title */
+"About" = "關於";
+
+/* Menu item: about panel */
+"About MaCursor" = "關於 MaCursor";
+
+/* Undo: add cursor */
+"Add Cursor" = "加入游標";
+
+/* Button: add shortcut slot */
+"Add shortcut slot" = "新增快速鍵欄位";
+
+/* Button: add new theme */
+"Add Theme" = "加入主題";
+
+/* Label: appearance picker */
+"Appearance" = "外觀";
+
+/* Badge: theme is applied */
+"Applied" = "已套用";
+
+/* Context menu: apply theme */
+"Apply" = "套用";
+
+
+/* Label: theme creator */
+"Creator" = "作者";
+
+/* Label: theme creator (with colon) */
+"Creator:" = "作者：";
+
+
+/* Format: theme subtitle (creator and version) */
+"by %@ • v%.1f" = "作者：%1$@ • v%2$.1f";
+
+/* Button: cancel action */
+"Cancel" = "取消";
+
+/* Undo: change theme creator */
+"Change Creator" = "更改作者";
+
+/* Undo: change theme HiDPI */
+"Change HiDPI" = "更改 HiDPI";
+
+/* Undo: change theme identifier */
+"Change Identifier" = "更改識別碼";
+
+/* Undo: change theme name */
+"Change Name" = "更改名稱";
+
+/* Undo: change theme version */
+"Change Version" = "更改版本";
+
+/* Placeholder: no cursor selected */
+"Choose a cursor from the list to edit its properties." = "從列表中選擇游標來編輯其屬性。";
+
+/* Placeholder: no theme selected */
+"Choose a cursor theme from the sidebar to view its cursors." = "從側邊欄選擇游標主題來檢視其中的游標。";
+
+/* Import panel description */
+"Choose cursor theme files to import (.cursor)" = "選擇要輸入的游標主題檔案（.cursor）";
+
+/* Button: close window */
+"Close" = "關閉";
+
+/* About: copyright notice */
+"Copyright © %@ Writronic. All rights reserved." = "Copyright © %@ Writronic. 保留一切權利。";
+
+/* Section: cursor settings */
+"Cursor Control" = "游標控制";
+
+/* About: app description */
+"Cursor Control for macOS" = "macOS 游標控制工具";
+
+/* Label: cursor scale slider */
+"Cursor Scale" = "游標縮放";
+
+/* Label: cursor theme picker */
+"Cursor Theme" = "游標主題";
+
+/* Undo suffix: cursor type */
+"cursor type" = "游標類型";
+/* Appearance mode: dark */
+"Dark" = "深色";
+
+/* Button: delete cursor */
+"Delete" = "刪除";
+
+/* Undo suffix: dimensions */
+"dimensions" = "尺寸";
+
+/* Button: discard changes */
+"Discard" = "捨棄";
+
+
+/* Label: drop zone */
+"Drop" = "拖放";
+
+/* Button: duplicate cursor */
+"Duplicate" = "複製";
+
+/* Button: edit theme */
+"Edit" = "編輯";
+
+/* Window title: theme editor */
+"Edit Theme" = "編輯主題";
+
+/* Error: write failure */
+"Error writing cursor theme to disk." = "將游標主題寫入磁碟時發生錯誤。";
+
+/* Undo suffix: frame count */
+"frame count" = "影格數";
+/* Undo suffix: frame duration */
+"frame duration" = "影格時間長度";
+/* Settings tab: general */
+"General" = "一般";
+
+/* About: license */
+"GPL-3.0" = "GPL-3.0";
+
+/* Badge: high resolution */
+"HD" = "HD";
+
+/* Section: helper tool */
+"Helper Tool" = "輔助程式";
+
+/* Checkbox: HiDPI cursors */
+"HiDPI" = "HiDPI";
+/* Undo suffix: hotspot */
+"hotspot" = "作用點";
+
+/* Button: import */
+"Import" = "輸入";
+
+/* Menu: import theme */
+"Import Theme..." = "輸入主題⋯";
+
+/* Button: install helper */
+"Install" = "安裝";
+
+/* Helper status: installed and active */
+"Installed & Active" = "已安裝並啟用";
+
+/* Section/Picker: language setting */
+"Language" = "語言";
+
+/* Button: dismiss restart prompt */
+"Later" = "稍後";
+
+/* Appearance mode: light */
+"Light" = "淺色";
+
+/* App name */
+"MaCursor" = "MaCursor";
+
+/* About: tagline */
+"Made with ❤️" = "用 ❤️ 製作";
+
+/* Error: duplicate cursor names */
+"Multiple cursors with the name(s): %@ exist." = "有多個游標使用相同名稱：%@。";
+
+/* Label: theme name */
+"Name:" = "名稱：";
+
+/* Button: new theme */
+"New Theme" = "新增主題";
+
+/* Error: no file URL */
+"No file URL set." = "未設定檔案 URL。";
+
+/* Error: directory not found */
+"No path found for directory in domain." = "在網域中找不到目錄的路徑。";
+
+/* Placeholder: no shortcuts */
+"No Shortcuts" = "沒有快速鍵";
+
+/* Placeholder: no theme selected */
+"None" = "無";
+
+/* Helper status: not installed */
+"Not Installed" = "未安裝";
+
+/* Placeholder: shortcut instructions */
+"Press + to add a favorite cursor shortcut." = "按下 + 來加入喜好游標的快速鍵。";
+
+/* Button: recording shortcut */
+"Press shortcut…" = "請按下快速鍵⋯";
+
+/* Section: cursor preview */
+"Preview" = "預覽";
+
+/* Button: record shortcut */
+"Record Shortcut" = "錄製快速鍵";
+
+/* Tooltip: remove representation */
+"Remove %@ representation" = "移除 %@ 影像版本";
+
+/* Undo: remove cursor */
+"Remove Cursor" = "移除游標";
+
+/* Button: remove shortcut slot */
+"Remove selected slot" = "移除所選欄位";
+
+/* Section: cursor representations */
+"Representations" = "影像版本";
+
+/* Helper status: requires approval */
+"Requires Approval in System Settings" = "需要在「系統設定」中核准";
+
+/* Button: reset settings */
+"Reset" = "重置";
+
+/* Description: reset button */
+"Reset all settings to default values (cannot be undone)" = "將所有設定重置為預設值（無法還原）";
+
+/* Alert title: reset confirmation */
+"Reset All Settings?" = "要重置所有設定嗎？";
+
+/* Section: reset settings */
+"Reset Settings" = "重置設定";
+
+/* Button: restart app */
+"Restart Now" = "立即重新啟動";
+
+/* Alert title: restart required */
+"Restart Required" = "需要重新啟動";
+
+/* Button: restore cursors */
+"Restore" = "回復";
+
+/* Button: restore system cursors */
+"Restore system cursors" = "回復系統游標";
+
+/* Button: save theme */
+"Save" = "儲存";
+
+/* Alert title: save failure */
+"Save failed" = "儲存失敗";
+
+/* Unit: seconds */
+"sec" = "秒";
+
+/* Placeholder: select cursor */
+"Select a Cursor" = "選擇游標";
+
+/* Placeholder: select theme */
+"Select a Cursor Theme" = "選擇游標主題";
+
+/* Window title: settings */
+"Settings" = "設定";
+
+/* Menu: open settings */
+"Settings..." = "設定⋯";
+
+/* Settings tab: shortcut */
+"Shortcut" = "快速鍵";
+
+/* Banner: helper tool required for shortcuts */
+"Shortcuts require the Helper Tool to be installed. You can install it from General → Helper Tool." = "必須先安裝「輔助程式」才能使用快速鍵。你可以從「一般」→「輔助程式」安裝。";
+
+/* Context menu: show in Finder */
+"Show in Finder" = "顯示於 Finder";
+
+/* Label: cursor size */
+"Size:" = "大小：";
+
+/* Appearance mode: system */
+"System" = "系統";
+
+/* Language picker: system default */
+"System Default" = "系統預設值";
+
+/* Alert message: cursor theme load failure */
+"The cursor theme could not be loaded." = "無法載入游標主題。";
+
+/* Alert message: language restart */
+"The language change will take effect after restarting MaCursor." = "重新啟動 MaCursor 後，語言更改才會生效。";
+
+/* Section: theme settings */
+"Theme" = "主題";
+
+/* Label: theme name */
+"Theme Name" = "主題名稱";
+
+/* Placeholder title: theme not found */
+"Theme Not Found" = "找不到主題";
+
+/* Alert message: reset confirmation */
+"This will remove all cursor themes, restore system cursors, and reset every preference to its default value. This action cannot be undone." = "這會移除所有游標主題、回復系統游標，並將所有偏好設定重置為預設值。此動作無法還原。";
+
+/* Button: uninstall helper */
+"Uninstall" = "解除安裝";
+
+/* Default creator */
+"Unknown" = "未知";
+
+/* Default new theme name */
+"Unnamed" = "未命名";
+
+/* Alert title: unsaved changes */
+"Unsaved Changes" = "尚未儲存的更改";
+
+/* About: version label */
+"Version %@" = "版本 %@";
+
+/* Label: theme version */
+"Version:" = "版本：";
+
+/* Link: website */
+"Visit Website" = "參訪網站";
+/* Alert message: unsaved changes */
+"Your changes will be discarded if you don't save them." = "如果不儲存，你所做的更改將會捨棄。";
+
+
+/* --- Theme conversion (import from other formats) --- */
+
+
+/* Menu: convert theme from another format */
+"Convert Theme..." = "轉換主題⋯";
+
+/* Convert theme panel title */
+"Convert Theme" = "轉換主題";
+
+/* Convert theme prompt */
+"Convert" = "轉換";
+
+/* Convert theme panel message */
+"Choose a Mousecape .cape file, a Windows cursor folder (.cur/.ani), or a Linux Xcursor theme folder." = "請選擇 Mousecape .cape 檔案、Windows 游標檔案夾（.cur/.ani）或 Linux Xcursor 主題檔案夾。";
+
+/* Mapped cursors group title */
+"Mapped" = "已對應";
+
+/* Secondary mapping tag */
+"2nd" = "次要";
+
+/* Warnings and ignored group title */
+"Warnings & ignored (%d)" = "警告與略過的項目（%d）";
+
+/* Add converted theme to library */
+"Add to Library" = "加入資料庫";
+
+/* Conversion failure alert title */
+"Conversion Failed" = "轉換失敗";
+
+/* OK button */
+"OK" = "好";
+
+/* Add to library then edit button */
+"Add & Edit…" = "加入並編輯⋯";
+
+/* Try area hint */
+"Hover to try the cursor — click to check the hotspot" = "將游標移到此處來試用，點按來檢查作用點";
+
+/* Show all slots checkbox */
+"Show All" = "顯示全部";
+
+/* Sidebar list layout */
+"List View" = "列表顯示方式";
+
+/* Sidebar grid layout */
+"Grid View" = "格狀顯示方式";
+
+/* Empty slot inspector title */
+"No cursor assigned" = "未指定游標";
+
+/* Empty slot inspector description */
+"Choose a source file or drop one onto the cell." = "選擇來源檔案，或將檔案拖放到格子上。";
+
+/* Choose cursor source button */
+"Choose Source…" = "選擇來源⋯";
+
+/* Choose source panel message */
+"Choose a cursor or image file (.cur, .ani, Xcursor, .png, .gif)" = "選擇游標或影像檔案（.cur、.ani、Xcursor、.png、.gif）";
+
+/* Sidebar search field placeholder */
+"Search" = "搜尋";
+
+/* Replace cursor source button */
+"Replace Source…" = "替換來源⋯";
+
+/* Clear slot button */
+"Clear Slot" = "清除欄位";
+
+/* Replace source failure alert title */
+"Could Not Replace Cursor" = "無法替換游標";
+
+/* Replace source failure alert message */
+"“%@” could not be read as a cursor or image file." = "無法將「%@」讀取為游標或影像檔案。";
+
+/* Tooltip: Apply stays disabled until the theme has a cursor */
+"Add at least one cursor to this theme before applying it." = "套用此主題前，請先加入至少一個游標。";
+
+/* Tooltip: Apply stays disabled until a cursor is bound to a cursor type */
+"Assign at least one cursor to a cursor type before applying this theme." = "套用此主題前，請先為游標類型指定至少一個游標。";
+
+/* --- Settings: cursor handedness, Tahoe variants, software updates --- */
+/* Settings section: Sparkle software updates */
+"Software Updates" = "軟體更新";
+
+/* Toggle: let Sparkle check for updates on its own */
+"Automatically check for updates" = "自動檢查更新項目";
+
+/* Menu item: run a Sparkle update check now */
+"Check for Updates…" = "檢查更新項目⋯";
+
+/* Toggle: hide the Tahoe cursor variants */
+"Hide Tahoe cursors" = "隱藏 Tahoe 游標";
+
+/* Explanation under the Hide Tahoe cursors toggle */
+"When enabled, Tahoe-specific cursor variants (ArrowS, IBeamS) are hidden. Removing a cursor will also remove its Tahoe counterpart." = "啟用時，會隱藏 Tahoe 專用的游標變體（ArrowS、IBeamS）。移除游標時，也會一併移除對應的 Tahoe 游標。";
+
+/* Picker: which hand holds the mouse */
+"Mouse Hand" = "慣用手";
+
+/* Handedness option: left */
+"Left Hand" = "左手";
+
+/* Handedness option: right */
+"Right Hand" = "右手";
+
+/* Toggle: cursor drop shadow */
+"Cursor Shadow" = "游標陰影";
+
+/* --- Convert Theme results, failures, and the Help menu --- */
+/* Help menu: opens the project page */
+"MaCursor Help" = "MaCursor 輔助說明";
+
+/* Theme creator attribution in the conversion review */
+"by %@" = "作者：%@";
+
+/* Conversion review: an ignored entry and the reason it was ignored */
+"%@: %@" = "%@：%@";
+
+/* Cursor list label: the slot has no cursor type assigned */
+"Unassigned" = "未指定";
+
+/* Conversion error: the cursor carries no image data */
+"The cursor has no images." = "此游標沒有影像。";
+
+/* Conversion error: the hot spot lies outside the cursor image */
+"Hotspot %lld,%lld is outside the %lld×%lld image." = "作用點 %lld,%lld 超出 %lld×%lld 影像的範圍。";
+
+/* Conversion error: nothing in the source maps to a macOS cursor slot */
+"No cursors in the input could be mapped to macOS cursor slots." = "輸入的項目中沒有任何游標可對應到 macOS 游標欄位。";
+
+/* Conversion error: the chosen file or folder could not be read */
+"Cannot read input: %@." = "無法讀取輸入項目：%@。";
+
+/* Convert Theme failure detail, embedded in “Cannot read input: …” */
+"no such file or directory: %@" = "沒有此檔案或目錄：%@";
+
+/* Convert Theme failure detail, embedded in “Cannot read input: …” */
+"cannot read %@" = "無法讀取 %@";
+
+/* Convert Theme failure detail, embedded in “Cannot read input: …” */
+"cannot list %@" = "無法列出 %@";
+
+/* Conversion error: unsupported input; %@ is a sentence naming the specific reason */
+"%@ Convert Theme accepts a Mousecape .cape file, a Windows cursor folder, or a Linux Xcursor theme folder." = "%@「轉換主題」可接受 Mousecape .cape 檔案、Windows 游標檔案夾或 Linux Xcursor 主題檔案夾。";
+
+/* Convert Theme rejection: the chosen file is a compressed archive */
+"%@ is an archive. Expand it first, then choose the theme folder inside it." = "%@ 是封存檔。請先解壓縮，再選擇其中的主題檔案夾。";
+
+/* Convert Theme rejection: the chosen file is a plain image */
+"%@ is an image, not a cursor theme. Use Edit Theme to drop images onto a cursor slot." = "%@ 是影像，不是游標主題。請使用「編輯主題」將影像拖放到游標欄位。";
+
+/* Conversion error: the chosen folder holds more than one theme */
+"This folder holds %lld theme files. Choose a single one to convert." = "此檔案夾包含 %lld 個主題檔案。請選擇其中一個來轉換。";
+
+/* Conversion error: the converted theme ended up with no cursors */
+"The theme has no cursors to write." = "此主題沒有可寫入的游標。";
+
+/* Conversion error: the theme name yields no valid identifier */
+"Theme name “%@” contains no usable characters." = "主題名稱「%@」沒有可用的字元。";
+
+/* Slot order rejection alert title */
+"Slot Sizes Out of Order" = "欄位尺寸順序錯誤";
+
+/* Slot order rejection alert message */
+"Slot images must stay in size order (10× > 5× > 2× > 1×). This image does not fit the %1$@ slot because of the image in the %2$@ slot." = "欄位影像必須依尺寸順序排列（10× > 5× > 2× > 1×）。由於 %2$@ 欄位中的影像，此影像不適用於 %1$@ 欄位。";
+
+/* Save blocked: cursor slot pixel sizes out of order */
+"“%@” has slot images out of size order (10× > 5× > 2× > 1×). Fix the slots before saving." = "「%@」的欄位影像未依尺寸順序排列（10× > 5× > 2× > 1×）。請先修正欄位再儲存。";
+
+/* Toggle switching the cursor theme by appearance or by time of day */
+"Theme Automation" = "主題自動化";
+
+/* Toggle that makes automatic switching follow the macOS appearance */
+"Match system appearance" = "配合系統外觀";
+
+/* Label for the Light appearance theme pick */
+"Light Appearance" = "淺色外觀";
+
+/* Label for the Dark appearance theme pick */
+"Dark Appearance" = "深色外觀";
+
+/* Warning shown when the Helper Tool is missing, under Theme Automation */
+"Theme Automation requires the Helper Tool. You can install it from General → Helper Tool." = "「主題自動化」需要「輔助程式」。你可以從「一般」→「輔助程式」安裝。";
+
+/* Label for the daytime scheduled switch */
+"Day mode" = "日間模式";
+
+/* Label for the nighttime scheduled switch */
+"Night mode" = "夜間模式";
+
+/* Radio group choosing between AM/PM and a 24-hour clock */
+"Time Format" = "時間格式";
+
+/* 12-hour clock option */
+"AM/PM" = "上午/下午";
+
+/* 24-hour clock option */
+"24 hours" = "24 小時制";
+
+/* Explanation shown under the Theme Automation toggle, naming both modes */
+"Switch the cursor theme with the macOS Light and Dark appearance, or set your own day and night times." = "隨 macOS 的淺色與深色外觀切換游標主題，或自行設定日間與夜間的時間。";
+
+/* Warning when both scheduled modes are given the same clock time */
+"Day mode and Night mode must start at different times, so the time was moved by one minute." = "日間模式與夜間模式的開始時間不能相同，因此時間已調整一分鐘。";
+
+/* Accessibility label for the hour pop-up menu */
+"Hour" = "小時";
+
+/* Accessibility label for the minute pop-up menu */
+"Minute" = "分鐘";
+
+/* Button opening the donation page */
+"Donate" = "贊助";
+
+/* Toggle giving one app its own cursor theme */
+"Per-App Themes" = "個別 App 主題";
+
+/* Opens an application picker to add an app rule or a Finder menu app row. */
+"Add App…" = "加入 App⋯";
+
+/* Accessibility label for the button that removes an app rule row */
+"Remove app rule" = "移除 App 規則";
+
+/* Notice when the chosen app already has a rule or is already in this Finder app list. */
+"That app is already in the list." = "該 App 已在列表中。";
+
+/* Explanation shown under the Per-App Themes toggle */
+"Each app can carry its own cursor theme. While that app is in front, MaCursor uses the theme you picked for it." = "每個 App 都可以有自己的游標主題。當該 App 在最前方時，MaCursor 會使用你為它選擇的主題。";
+
+/* Warning shown when the Helper Tool is missing, under Per-App Themes */
+"Per-App Themes requires the Helper Tool. You can install it from General → Helper Tool." = "「個別 App 主題」需要「輔助程式」。你可以從「一般」→「輔助程式」安裝。";
+
+/* Toggle activating the window under the pointer, also the Accessibility request window title */
+"Focus on Hover" = "懸停聚焦";
+
+/* Warning shown when the Helper Tool is missing, under Focus on Hover */
+"Focus on Hover requires the Helper Tool. You can install it from General → Helper Tool." = "「懸停聚焦」需要「輔助程式」。你可以從「一般」→「輔助程式」安裝。";
+
+/* Warning shown while focus follows mouse is enabled but Accessibility permission is missing */
+"Accessibility access is missing. Allow MaCursorHelper in Privacy & Security → Accessibility." = "缺少「輔助使用」權限。請在「隱私權與安全性」→「輔助使用」中允許 MaCursorHelper。";
+
+/* Button that opens the Accessibility pane of System Settings */
+"Open System Settings" = "打開「系統設定」";
+
+/* Explanation shown under the Focus on Hover toggle */
+"When you hover over a window with the cursor, MaCursor raises it to the front and hands it the focus after a short delay." = "當游標停留在視窗上時，MaCursor 會在短暫延遲後將該視窗移到最前方並設為焦點。";
+
+/* Menu bar panel: heading in front of the applied theme name */
+"Current Cursor" = "目前的游標";
+
+/* Menu bar panel: heading above the theme list */
+"Cursor Themes" = "游標主題";
+
+/* Menu bar right-click menu: opens the main window */
+"Open MaCursor" = "打開 MaCursor";
+
+/* Settings section: MaCursor's own menu bar options */
+"Menu Bar" = "選單列";
+
+/* Toggle: show the Helper Tool's icon in the menu bar */
+"Show Menu Bar Icon" = "顯示選單列圖像";
+
+/* Caption under the Show Menu Bar Icon toggle while the Helper Tool is not installed */
+"The menu bar icon is provided by the Helper Tool. Install it above to use it." = "選單列圖像由「輔助程式」提供。請在上方安裝後使用。";
+
+/* Caption under the Show Menu Bar Icon toggle */
+"Shows a MaCursor icon in the menu bar for quick access. If it does not appear, open System Settings and look in the Menu Bar section." = "在選單列中顯示 MaCursor 圖像以便快速取用。如果沒有出現，請打開「系統設定」並查看「選單列」部分。";
+
+/* Menu bar panel */
+
+/* Menu bar panel: theme name shown when no theme is applied */
+"System cursors" = "系統游標";
+
+/* Menu bar panel: placeholder when the library is empty */
+"No cursor themes yet" = "尚無游標主題";
+
+/* Menu bar panel: label of the per-app theme picker */
+"Cursor for this app" = "此 App 的游標";
+
+/* Menu bar panel: the theme the frontmost app's rule applies; %@ is the theme name */
+"Uses %@" = "使用 %@";
+
+/* Menu bar panel: the frontmost app has no rule and follows the applied theme */
+"Uses the current cursor" = "使用目前的游標";
+
+/* Menu bar panel: placeholder when no app is frontmost */
+"No app in front" = "最前方沒有 App";
+
+/* Menu bar panel: heading above the scale slider and the toggles */
+"Quick Controls" = "快速控制";
+
+/* Menu bar panel: status under the Focus on Hover toggle while the permission is missing */
+"Needs Accessibility access" = "需要「輔助使用」權限";
+
+/* Slider label: translucency of the menu bar panel */
+"Panel Background" = "面板背景";
+
+/* Caption under the Panel Background slider */
+"Sets how see-through the menu bar panel is: the middle of the slider is the standard frosted glass, the minimum is clear, the maximum is solid." = "設定選單列面板的透明程度：滑桿中間為標準毛玻璃效果，最小值為透明，最大值為不透明。";
+
+/* Favorites */
+
+/* Context menu: mark the theme as a favorite */
+"Add to Favorites" = "加入喜好項目";
+
+/* Context menu: unmark the favorite theme */
+"Remove from Favorites" = "從喜好項目中移除";
+
+/* Menu bar panel: placeholder when no theme is a favorite */
+"No favorite themes yet" = "尚無喜好主題";
+
+/* Menu bar panel: caption under the favorites placeholder */
+"Mark themes as favorites in MaCursor to show them here." = "在 MaCursor 中將主題標示為喜好項目，即可在此顯示。";
+
+/* Menu bar panel: row that reads the text in a box on the screen. CleanShot X calls it Capture Text (OCR) in its menu */
+"Capture Text (OCR)" = "擷取文字（OCR）";
+
+/* Menu bar panel: row that opens a picture from a file in the editor. CleanShot X calls it Open... in its menu */
+"Open..." = "打開⋯";
+
+/* Menu bar panel: row that opens the picture on the clipboard in the editor. Dim when the clipboard has no picture */
+"Open from Clipboard" = "從剪貼板打開";
+
+/* Menu bar panel: row that picks a picture file and floats it on the screen. CleanShot X calls it Pin to the Screen... in its menu */
+"Pin to the Screen..." = "釘選到螢幕⋯";
+
+/* Helper status: installed but not running */
+"Installed, not running" = "已安裝，未執行";
+
+/* Menu bar right-click menu: quits the app */
+"Quit MaCursor" = "結束 MaCursor";
+
+/* Empty search result in the Edit Theme sidebar; %@ is the search text */
+"No Results for “%@”" = "找不到「%@」的結果";
+
+/* Heading of the window that opens when focus follows mouse is turned on without Accessibility access */
+"Allow Accessibility Access" = "允許「輔助使用」權限";
+
+/* Explanation in that window; "MaCursorHelper" is the product name of the login-item helper and stays untranslated; "Allow for Accessibility" is the button below it */
+"MaCursorHelper needs Accessibility access to bring the window under the mouse pointer to the front. Choose Allow for Accessibility, then turn on MaCursorHelper in Privacy & Security → Accessibility." = "MaCursorHelper 需要「輔助使用」權限，才能將滑鼠游標下方的視窗移到最前方。請選擇「允許輔助使用」，然後在「隱私權與安全性」→「輔助使用」中開啟 MaCursorHelper。";
+
+/* Primary button of that window; asks the helper to show the macOS permission dialog */
+"Allow for Accessibility" = "允許輔助使用";
+
+/* Secondary button of that window; closes it and leaves focus follows mouse on */
+"Not Now" = "現在不要";
+
+/* Status shown in that window after the button was pressed */
+"Waiting for access. This window updates as soon as MaCursorHelper is allowed." = "正在等待權限。一旦允許 MaCursorHelper，此視窗就會立即更新。";
+
+/* Status shown in that window once Accessibility access was granted */
+"Access granted" = "已取得權限";
+
+/* Button that closes that window once access was granted */
+"Let’s Go!" = "開始使用！";
+
+/* Welcome window: window title and heading of the first page */
+"Welcome to MaCursor" = "歡迎使用 MaCursor";
+
+/* Welcome window: main button on the middle pages */
+"Next" = "下一步";
+
+/* Welcome window: heading of the last page */
+"You’re All Set" = "一切就緒";
+
+/* Welcome window: text of the Helper Tool page */
+"The Helper Tool starts when you log in. It keeps your cursors after a restart and runs most features on the next pages. Install it now, or later in Settings → General." = "「輔助程式」會在你登入時啟動。它會在重新啟動後保留你的游標，並執行後續頁面中的大部分功能。你可以現在安裝，或稍後在「設定」→「一般」中安裝。";
+
+/* Welcome window: line under the switches while the Helper Tool is not installed */
+"Install the Helper Tool to use the switches on this page." = "請安裝「輔助程式」以使用此頁面的開關。";
+
+/* Welcome window: title of the warning shown before the window closes */
+"Are you sure you want to close this window?" = "確定要關閉此視窗嗎？";
+
+/* Alert title when a chosen or dropped file cannot become a cursor or slot image */
+"Could Not Use File" = "無法使用檔案";
+
+/* Alert message when an animated GIF dropped on a slot has a different frame count or shape than the cursor's other slots */
+"This animation does not match the other slots of this cursor. Every slot needs the same number of frames and the same proportions." = "此動畫與此游標的其他欄位不符。每個欄位的影格數與比例都必須相同。";
+
+/* Settings sidebar tab, main switch and request window title for the menu opened by right-clicking. Use the everyday term for this menu. */
+"Right-Click Menu" = "右鍵選單";
+/* Finder right-click menu item that copies selected paths or the current folder path. */
+"Copy Path" = "拷貝路徑";
+/* Finder extension access caption on macOS 13 and 14, shared by the request window and inline controls. Refers to all MaCursor shortcuts, not only Copy Path. MaCursorFinder is the extension product name and stays untranslated. */
+"Enable MaCursorFinder in System Settings to add MaCursor’s shortcuts to Finder’s right-click menu." = "在「系統設定」中啟用 MaCursorFinder，即可將 MaCursor 的捷徑加入 Finder 的右鍵選單。";
+
+/* General explanation under the Right-Click Menu switch. */
+"Adds MaCursor’s shortcuts to the right-click menu in Finder and on the Desktop." = "將 MaCursor 的捷徑加入 Finder 和桌面的右鍵選單。";
+
+/* Warning when the saved Right-Click Menu switch is on but macOS has disabled the extension. */
+"The Finder extension is turned off." = "Finder 延伸功能已關閉。";
+
+/* Finder extension access instructions on macOS 15.2 and later. Use Apple's exact localized System Settings labels, including spacing. MaCursorFinder is the extension product name and stays untranslated. */
+"Turn on MaCursorFinder in System Settings → General → Login Items & Extensions → Extensions → File Providers." = "請在「系統設定」→「一般」→「登入項目與延伸功能」→「延伸功能」→「檔案提供者」中開啟 MaCursorFinder。";
+
+/* Finder extension access instructions for the macOS 15.0 and 15.1 System Settings bug. */
+"macOS 15.0 and 15.1 cannot turn on Finder extensions from System Settings. Copy the command and run it in Terminal." = "macOS 15.0 和 15.1 無法從「系統設定」開啟 Finder 延伸功能。請拷貝指令並在「終端機」中執行。";
+
+/* Button that copies the Finder extension enable command for Terminal. */
+"Copy Command" = "拷貝指令";
+
+/* Error when the bundled Finder extension could not be registered. */
+"MaCursor could not register its Finder extension." = "MaCursor 無法註冊其 Finder 延伸功能。";
+
+/* Button that retries registering the bundled Finder extension. */
+"Try Again" = "再試一次";
+
+/* Explanation when macOS is running the app from an App Translocation path. */
+"Move MaCursor to the Applications folder to use the Right-Click Menu." = "請將 MaCursor 移到「應用程式」檔案夾以使用「右鍵選單」。";
+
+/* Caption when macOS has enabled the Finder extension. */
+"If the menu does not appear right away, quit and reopen Finder." = "如果選單沒有立即出現，請結束並重新打開 Finder。";
+
+/* Top-level Finder item and the base name of the created .txt file; must not contain / or :. */
+"New Text File" = "新增文字檔案";
+
+/* Top-level Finder item and the base name of the created .md file; must not contain / or :. */
+"New Markdown File" = "新增 Markdown 檔案";
+
+/* Finder submenu and Settings subtab for opening the selection in an app. */
+"Open With" = "打開檔案的應用程式";
+
+/* Finder right-click item. %@ is an app name; place it in the natural word order for this language. */
+"Open With %@" = "使用 %@ 打開";
+
+/* Caption for an app row in either Finder list when the app cannot be found. */
+"The chosen app is not installed." = "未安裝所選的 App。";
+
+/* Settings subtab for the flat Finder menu actions. */
+"Main Menu" = "主選單";
+
+/* Finder submenu and Settings subtab for creating files. */
+"New File" = "新增檔案";
+
+/* Finder submenu and Settings subtab for apps that open the current folder. */
+"Common Apps" = "常用 App";
+
+/* File type inside New File and its Settings row. The extension is shown separately. */
+"Text File" = "文字檔案";
+
+/* File type inside New File and its Settings row. Keep Markdown as the format name. */
+"Markdown File" = "Markdown 檔案";
+
+/* Switch column: include this row in the Finder menu. */
+"Enable" = "啟用";
+
+/* Top-level Finder item for opening a folder. %@ is the chosen app name; use natural word order. */
+"Open in %@" = "在 %@ 中打開";
+
+/* Accessibility label and help for the minus button. Removes the app from this list, not from the Mac. */
+"Remove App" = "移除 App";
+
+/* Finder action and Main Menu switch. Sets the hidden flag on selected files or folders without renaming. A plural may cover one selection. */
+"Hide Selected File(s)" = "隱藏所選檔案";
+
+/* Finder action and Main Menu switch. Clears the selected items' hidden flag without renaming. Dot-prefixed names remain hidden. */
+"Unhide Selected Files" = "取消隱藏所選檔案";
+
+/* Finder action and Main Menu switch. Path means the current folder. Hides direct children only, skips dot-prefixed names, and never recurses. */
+"Hide All Files in Path" = "隱藏路徑中的所有檔案";
+
+/* Finder action and Main Menu switch. Clears hidden flags on direct children of the current folder only. Never recurses; dot-prefixed names remain hidden. */
+"Unhide All Files in Path" = "取消隱藏路徑中的所有檔案";
+
+/* Settings subtab with the Copy Path and Hide/Unhide switches. */
+"Actions" = "動作";
+
+/* Note under the Main Menu heading. The rows are the right-click menu items in Finder's order. */
+"Everything that is on, in the order Finder shows it. Drag a row to move it." = "所有已開啟的項目，依 Finder 中的顯示順序排列。拖移橫列即可移動。";
+
+/* Note under the Actions heading. Main Menu is the name of the first subtab. */
+"Turn items on or off. Items that are on show in Main Menu." = "開啟或關閉項目。已開啟的項目會顯示於「主選單」。";
+
+/* Note under the New File heading. */
+"File types you can create from the right-click menu." = "可從右鍵選單製作的檔案類型。";
+
+/* Note under the Open With heading. */
+"Opens the selected files in one of these apps." = "使用其中一個 App 打開所選檔案。";
+
+/* Note under the Common Apps heading. */
+"Opens the current folder in one of these apps." = "在其中一個 App 中打開目前的檔案夾。";
+
+/* Main Menu column heading: one line of the right-click menu. */
+"Item" = "項目";
+
+/* Main Menu column heading: the apps or file types inside a submenu. */
+"Contains" = "包含";
+
+/* Main Menu column heading: whether the item appears on files, on empty space, or on both. */
+"Shows on" = "顯示位置";
+
+/* New File column heading. */
+"File Type" = "檔案類型";
+
+/* Open With and Common Apps column heading. */
+"App" = "App";
+
+/* Shows on value: the item appears when you right-click files or folders. */
+"Files" = "檔案";
+
+/* Shows on value: the item appears when you right-click empty space in a Finder window or on the Desktop. */
+"Empty space" = "空白處";
+
+/* Shows on value: the item appears on files and on empty space. */
+"Files and empty space" = "檔案和空白處";
+
+/* Actions row caption: the item appears when you right-click files or folders. */
+"Shows on files" = "在檔案上顯示";
+
+/* Actions row caption: the item appears when you right-click empty space in a Finder window or on the Desktop. */
+"Shows on empty space" = "在空白處顯示";
+
+/* Actions row caption: the item appears on files and on empty space. */
+"Shows on files and empty space" = "在檔案和空白處顯示";
+
+/* Context menu item on a Main Menu row: moves the item one place up. */
+"Move Up" = "上移";
+
+/* Context menu item on a Main Menu row: moves the item one place down. */
+"Move Down" = "下移";
+
+/* Main Menu table when no right-click menu item is on. */
+"Nothing is turned on." = "沒有開啟任何項目。";
+
+/* Column heading over a pop-up that picks where the row shows: Main Menu or its submenu. */
+"Show in" = "顯示於";
+
+/* Finder toolbar button menu when the window shows a place the Finder extension cannot use, such as Applications, Recents or AirDrop. */
+"Not available in this location." = "在此位置無法使用。";
+
+/* Finder toolbar button menu when every right-click menu item that is on shows only on files, so none shows on empty space. */
+"Items that are on show only on files." = "已開啟的項目只會在檔案上顯示。";
+
+/* Title of the Full Disk Access row on the Right-Click Menu page and of step 2 in its access window. Use the name System Settings gives this privacy setting. */
+"Full Disk Access" = "完全取用磁碟";
+
+/* Title of step 1 in the Right-Click Menu access window, where the user turns on MaCursor’s Finder extension. */
+"Finder Extension" = "Finder 延伸功能";
+
+/* Progress line above the step title in the Right-Click Menu access window. */
+"Step 1 of 2" = "步驟 1（共 2 步）";
+
+/* Progress line above the step title in the Right-Click Menu access window. */
+"Step 2 of 2" = "步驟 2（共 2 步）";
+
+/* Button in the Right-Click Menu access window that moves from step 1 to step 2 once the Finder extension is on. */
+"Continue" = "繼續";
+
+/* Caption of the Full Disk Access warning on the Right-Click Menu page and of step 2 in its access window. The Right-Click Menu stays off until MaCursor has this access. After the setting is turned on, macOS offers to quit and reopen the app. */
+"MaCursor needs Full Disk Access. Turn on MaCursor in System Settings, then quit and reopen MaCursor if macOS asks." = "MaCursor 需要「完全取用磁碟」權限。請在「系統設定」中開啟 MaCursor；如果 macOS 提出要求，請結束並重新打開 MaCursor。";
+
+/* Warning when the saved Right-Click Menu switch is on but MaCursor has no Full Disk Access. */
+"Full Disk Access is turned off." = "「完全取用磁碟」已關閉。";
+
+/* Settings tab name and its switch; the feature draws a fading trail behind the pointer */
+"Cursor Trails" = "游標軌跡";
+
+/* Warning under the Cursor Trails switch when the helper is missing */
+"Cursor Trails requires the Helper Tool. You can install it from General → Helper Tool." = "「游標軌跡」需要「輔助程式」。你可以從「一般」→「輔助程式」安裝。";
+
+/* Label of the slider that sets how long the cursor trail is */
+"Length" = "長度";
+
+/* Left end of the trail Length slider */
+"Short" = "短";
+
+/* Right end of the trail Length slider */
+"Long" = "長";
+
+/* Heading above the grid of trail colour cards */
+"Colors" = "顏色";
+
+/* First colour card; the trail takes its colours from the theme's arrow */
+"Match Cursor Theme" = "配合游標主題";
+
+/* Name of a trail colour card (amber, orange, red) */
+"Blaze" = "烈焰";
+
+/* Trail colour card (yellow, lime, green) */
+"Lime" = "萊姆";
+
+/* Trail colour card (green, teal, blue) */
+"Jade" = "翡翠";
+
+/* Trail colour card (teal, sky blue, blue) */
+"Lagoon" = "潟湖";
+
+/* Trail colour card (blue, indigo, violet) */
+"Cobalt" = "鈷藍";
+
+/* Trail colour card (violet, magenta, pink) */
+"Orchid" = "蘭花";
+
+/* Trail colour card (pink, rose, red) */
+"Cherry" = "櫻桃";
+
+/* Trail colour card (cyan, violet, magenta) */
+"Electric" = "電光";
+
+/* Trail colour card (orange, magenta, indigo) */
+"Twilight" = "暮光";
+
+/* Trail colour card (red, yellow, green, blue, violet) */
+"Prism" = "稜鏡";
+
+/* Trail colour card (light to dark grey) */
+"Graphite" = "石墨";
+
+/* Label of the slider that sets how wide the cursor trail is */
+"Width" = "寬度";
+
+/* Left end of the trail Width slider */
+"Thin" = "細";
+
+/* Right end of the trail Width slider */
+"Wide" = "粗";
+
+/* Switch under Cursor Trails, also a row in the menu bar panel: on, the graphics hardware draws the trail; off, the processor draws it. Use Apple's own term for graphics hardware in your language, and keep the label short enough for the menu bar row */
+"Use Graphics Hardware" = "使用圖形硬體";
+
+/* Switch under Cursor Trails: on, the trail grows more see-through toward its old end; off, it keeps one solid colour */
+"Fade" = "淡出";
+
+/* Grey note under the greyed-out Use Graphics Hardware switch on a Mac without Metal graphics */
+"This Mac has no Metal graphics, so the processor draws the trail." = "這部 Mac 沒有 Metal 圖形功能，因此由處理器繪製軌跡。";
+
+/* Label of the pop-up menu above the trail Length slider; it picks how the trail is drawn: Line, Echoes or a particle style */
+"Style" = "樣式";
+
+/* Trail style: one smooth line that follows the pointer */
+"Line" = "線條";
+
+/* Switch under the trail Width slider: while the pointer rests, a soft round glow in the card's colours stays under it until the pointer moves */
+"Glow when still" = "靜止時發光";
+
+/* Settings tab and switch: hold keys, draw a shape with the pointer, let go and an action runs */
+"Cursor Gestures" = "游標手勢";
+
+"Cursor Gestures requires the Helper Tool. You can install it from General → Helper Tool." = "「游標手勢」需要「輔助程式」。你可以從「一般」→「輔助程式」安裝。";
+
+"Hold the trigger keys or button, draw a shape with the pointer and let go to run its action. Esc or any other key cancels the gesture, and so does a left click when repeat is off. With repeat on, left-click while you still hold the trigger to run the last gesture again." = "按住觸發按鍵或按鈕，用游標畫出形狀，然後放開即可執行動作。按下 Esc 或任何其他按鍵會取消手勢；重複功能關閉時，按左鍵也會取消。重複功能開啟時，在仍按住觸發鍵的情況下按左鍵，即可再次執行上一個手勢。";
+
+/* Cursor Gestures editor: heading over the shape pictures */
+"Shape" = "形狀";
+
+"Add a gesture, then pick its shape and what it does." = "加入手勢，然後選擇其形狀和要執行的動作。";
+
+/* Cursor Gestures action: applies the favorite theme after the current one */
+"Next Favorite Theme" = "下一個喜好主題";
+
+/* Cursor Gestures action: puts back the macOS cursors, keeping size, hand and shadow settings */
+"Use System Cursors" = "使用系統游標";
+
+"MaCursorHelper needs Accessibility access to see the keys you hold, to hold back the mouse buttons and two-finger scrolls that draw a gesture, and to run its action. Choose Allow for Accessibility, then turn on MaCursorHelper in Privacy & Security → Accessibility." = "MaCursorHelper 需要「輔助使用」權限，才能偵測你按住的按鍵、攔截用來繪製手勢的滑鼠按鈕和兩指捲動，並執行手勢的動作。請選擇「允許輔助使用」，然後在「隱私權與安全性」→「輔助使用」中開啟 MaCursorHelper。";
+
+/* Cursor Gestures: system actions, sent as the macOS default keyboard shortcuts */
+"Mission Control" = "指揮中心";
+"App Exposé" = "App Exposé";
+"Move Left a Space" = "向左移動一個空間";
+"Move Right a Space" = "向右移動一個空間";
+"Show Desktop" = "顯示桌面";
+"Spotlight" = "Spotlight";
+"Lock Screen" = "鎖定螢幕";
+"Force Quit Window" = "「強制結束」視窗";
+"Screenshot of the Screen" = "整個螢幕的截圖";
+"Screenshot of an Area" = "選取區域的截圖";
+"Screenshot Options" = "截圖選項";
+
+/* Cursor Gestures: switch that raises the window under the pointer before a shortcut or text is sent */
+"Bring the Window Under the Pointer Forward First" = "先將游標下方的視窗移到最前方";
+
+/* Cursor Gestures: actions on the window under the pointer */
+"Left Half" = "左半部";
+"Right Half" = "右半部";
+"Top Half" = "上半部";
+"Bottom Half" = "下半部";
+"Top Left Quarter" = "左上四分之一";
+"Top Right Quarter" = "右上四分之一";
+"Bottom Left Quarter" = "左下四分之一";
+"Bottom Right Quarter" = "右下四分之一";
+"Left Third" = "左側三分之一";
+"Center Third" = "中間三分之一";
+"Right Third" = "右側三分之一";
+"Left Two Thirds" = "左側三分之二";
+"Right Two Thirds" = "右側三分之二";
+"Maximize" = "最大化";
+"Center" = "置中";
+"Next Display" = "下一部顯示器";
+"Restore Size" = "回復大小";
+"Minimize" = "縮到最小";
+"Close Window" = "關閉視窗";
+"Full Screen" = "全螢幕";
+"Hide App" = "隱藏 App";
+
+/* Cursor Gestures: system actions for sound, brightness, sleep and the screen saver */
+"Volume Up" = "調高音量";
+"Volume Down" = "調低音量";
+"Mute" = "靜音";
+"Brightness Up" = "調高亮度";
+"Brightness Down" = "調低亮度";
+"Sleep" = "睡眠";
+"Start Screen Saver" = "啟動螢幕保護程式";
+
+/* Cursor Gestures: slider for how closely a stroke must follow a shape to run its action */
+"Strictness" = "嚴格程度";
+/* Cursor Gestures: slider for the smallest stroke that runs an action */
+"Minimum Size" = "最小尺寸";
+/* Cursor Gestures: hint inside the box where you draw a shape */
+"Draw the shape here in one stroke." = "在此以一筆畫出形狀。";
+/* Cursor Gestures: placeholder of the name field of a recorded shape */
+"Shape Name" = "形狀名稱";
+/* Cursor Gestures: switch; when on, the shape drawn the other way round is a different shape */
+"Direction Counts" = "區分方向";
+
+/* Cursor Gestures: filter chip and choice for the gestures that work in every app */
+"All Apps" = "所有 App";
+/* Cursor Gestures: row with the menu of apps where no gesture runs */
+"Ignored Apps" = "忽略的 App";
+/* Cursor Gestures: help tag of the Ignored Apps row */
+"Cursor Gestures stay off in these apps for the triggers you pick." = "對於你選擇的觸發方式，「游標手勢」在這些 App 中會保持關閉。";
+/* Cursor Gestures: action categories */
+"Apps" = "App";
+"Browser and Tabs" = "瀏覽器與標籤頁";
+"Clipboard" = "剪貼板";
+"Windows" = "視窗";
+"Custom" = "自訂";
+
+/* Cursor Gestures: shape families */
+"Lines" = "直線";
+"Diagonals" = "斜線";
+"Corners" = "轉角";
+"Returns" = "折返";
+"Curves" = "曲線";
+"Letters" = "字母";
+
+/* Cursor Gestures: shape names; the stroke starts where the name starts */
+"Line Up" = "向上直線";
+"Line Down" = "向下直線";
+"Line Left" = "向左直線";
+"Line Right" = "向右直線";
+"Slant Up Right" = "向右上斜線";
+"Slant Up Left" = "向左上斜線";
+"Slant Down Right" = "向右下斜線";
+"Slant Down Left" = "向左下斜線";
+"Right, Then Down" = "先向右再向下";
+"Right, Then Up" = "先向右再向上";
+"Left, Then Down" = "先向左再向下";
+"Left, Then Up" = "先向左再向上";
+"Down, Then Right" = "先向下再向右";
+"Down, Then Left" = "先向下再向左";
+"Up, Then Right" = "先向上再向右";
+"Up, Then Left" = "先向上再向左";
+"Up and Back" = "向上再折返";
+"Down and Back" = "向下再折返";
+"Left and Back" = "向左再折返";
+"Right and Back" = "向右再折返";
+"Up Right and Back" = "向右上再折返";
+"Up Left and Back" = "向左上再折返";
+"Down Right and Back" = "向右下再折返";
+"Down Left and Back" = "向左下再折返";
+"Backward C" = "反向 C";
+"U, Right to Left" = "U（由右至左）";
+"Arch" = "拱形";
+"Arch, Right to Left" = "拱形（由右至左）";
+"Circle" = "圓圈";
+"V, Right to Left" = "V（由右至左）";
+"Peak" = "尖峰";
+
+/* Cursor Gestures: built-in actions; menu names follow each language's own Apple menus */
+"Undo" = "還原";
+"Redo" = "重做";
+"Switch to Last App" = "切換到上一個 App";
+"Back" = "返回";
+"Forward" = "往前";
+"Top of Page" = "頁面頂端";
+"Bottom of Page" = "頁面底部";
+"New Tab" = "新增標籤頁";
+"Close Tab" = "關閉標籤頁";
+"Reload Page" = "重新載入頁面";
+"Reopen Last Closed Tab" = "重新打開上次關閉的標籤頁";
+"Show Next Tab" = "顯示下一個標籤頁";
+"Show Previous Tab" = "顯示上一個標籤頁";
+"Copy" = "拷貝";
+"Cut" = "剪下";
+"Paste" = "貼上";
+
+/* Cursor Gestures: the short line under each action's name */
+"Take back your last change" = "還原上一次更改";
+"Bring back what you took back" = "重做剛才還原的更改";
+"Go to the app you used before this one" = "前往你先前使用的 App";
+"Go to the page you saw before" = "前往上一個檢視的頁面";
+"Go to the page you saw after this one" = "前往下一個檢視的頁面";
+"Jump to the start of the page" = "跳到頁面開頭";
+"Jump to the end of the page" = "跳到頁面結尾";
+"Open an empty tab" = "打開空白標籤頁";
+"Close the tab you are on" = "關閉目前的標籤頁";
+"Load the page again" = "再次載入頁面";
+"Bring back the tab you closed" = "恢復你關閉的標籤頁";
+"Move one tab to the right" = "移到右側的標籤頁";
+"Move one tab to the left" = "移到左側的標籤頁";
+"Put the selection on the clipboard" = "將所選內容放到剪貼板";
+"Move the selection to the clipboard" = "將所選內容移到剪貼板";
+"Insert what is on the clipboard" = "插入剪貼板中的內容";
+"Fit the window under the pointer to this place" = "將游標下方的視窗調整到此位置";
+"Move the window to the next display" = "將視窗移到下一部顯示器";
+"Put the window back where it was" = "將視窗放回原處";
+"Send the window to the Dock" = "將視窗縮到 Dock";
+"Close the window under the pointer" = "關閉游標下方的視窗";
+"Fill the screen with the window, or go back" = "讓視窗填滿螢幕，或恢復原狀";
+"Hide every window of the app" = "隱藏該 App 的所有視窗";
+"See all open windows at once" = "一次查看所有打開的視窗";
+"See the windows of the app in front" = "查看最前方 App 的視窗";
+"Go to the Space on the left" = "前往左側的空間";
+"Go to the Space on the right" = "前往右側的空間";
+"Move every window aside" = "將所有視窗移到一旁";
+"Search your Mac" = "搜尋你的 Mac";
+"Lock the Mac right away" = "立即鎖定 Mac";
+"Choose an app that is not responding" = "選擇沒有回應的 App";
+"Save a picture of the whole screen" = "儲存整個螢幕的圖片";
+"Save a picture of the part you choose" = "儲存所選部分的圖片";
+"Open the screenshot tools" = "打開截圖工具";
+"Make the sound louder" = "調高聲音";
+"Make the sound quieter" = "調低聲音";
+"Turn the sound off or on" = "關閉或開啟聲音";
+"Make the display brighter" = "調亮顯示器";
+"Make the display darker" = "調暗顯示器";
+"Put the Mac to sleep" = "讓 Mac 進入睡眠";
+"Show the screen saver now" = "立即顯示螢幕保護程式";
+"Apply the next theme in your favorites" = "套用喜好項目中的下一個主題";
+"Go back to the standard macOS cursors" = "恢復標準 macOS 游標";
+"Apply this theme" = "套用此主題";
+
+/* Cursor Gestures: buttons above the gesture cards; New Gesture is also the title of the editor window for a new gesture */
+"New Gesture" = "新增手勢";
+"Shapes" = "形狀";
+/* Cursor Gestures: filter chip that shows every gesture, or every action */
+"All" = "全部";
+/* Cursor Gestures: heading over the shapes you drew yourself */
+"Your Shapes" = "你的形狀";
+/* Cursor Gestures: title of the window that edits a gesture */
+"Edit Gesture" = "編輯手勢";
+/* Cursor Gestures editor: column headings */
+"Trigger" = "觸發方式";
+"Details" = "詳細資訊";
+/* Cursor Gestures editor: picker of how you draw: while holding keys, with a mouse button held, or with two fingers on the trackpad */
+"Draw With" = "繪製方式";
+"Held Keys" = "按住的按鍵";
+"Right Button" = "右鍵";
+"Middle Button" = "中鍵";
+/* Cursor Gestures: a mouse button other than the left, right and middle ones */
+"Side Button" = "側鍵";
+"Two Fingers" = "兩指";
+/* Cursor Gestures editor: picker that limits a trigger to the mouse, the trackpad or both */
+"Device" = "裝置";
+"Mouse" = "滑鼠";
+"Trackpad" = "觸控式軌跡板";
+"Both" = "兩者";
+/* Cursor Gestures editor: the device a trigger works on, shown after its keys or button in the Trigger step, when it works on both */
+"Mouse or Trackpad" = "滑鼠或觸控式軌跡板";
+/* Cursor Gestures editor: button that adds another way to start the same gesture, and the accessibility label of the button that removes one */
+"Add Trigger" = "加入觸發方式";
+"Remove Trigger" = "移除觸發方式";
+/* Cursor Gestures editor: button that opens a box where you draw a shape of your own */
+"Draw New" = "繪製新形狀";
+/* Cursor Gestures editor: help tag of a shape tile another gesture already uses */
+"Another gesture uses this shape with the same trigger." = "另一個手勢已使用此形狀和相同的觸發方式。";
+/* Cursor Gestures editor: name field of the gesture */
+"Name" = "名稱";
+/* Cursor Gestures editor: choice of the apps a gesture works in */
+"Works In" = "適用於";
+"Chosen Apps" = "所選 App";
+/* Cursor Gestures editor: note under the Actions step's title, always shown */
+"Click an action to add it. Add more to run them in order." = "點按動作即可加入。加入多個動作會依序執行。";
+/* Cursor Gestures editor: pause before a step runs; %@ is a length of time such as 150 ms */
+"Wait %@" = "等待 %@";
+/* Cursor Gestures editor: accessibility label of the button that removes a step */
+"Remove Step" = "移除步驟";
+/* Cursor Gestures editor: warning when another gesture has the same shape and trigger; %@ is that gesture's name */
+"“%@” already uses this shape and trigger." = "「%@」已使用此形狀和觸發方式。";
+/* Cursor Gestures editor: button in that warning; the other gesture gives up the trigger */
+"Replace" = "取代";
+
+/* Cursor Gestures settings: switches; each row gets a reset button once it differs from its default */
+"Show the Line While You Draw" = "繪製時顯示線條";
+"Turn the Line Green When a Shape Matches" = "形狀相符時將線條變為綠色";
+"Repeat with a Left Click on a Mouse" = "在滑鼠上按左鍵來重複";
+"Repeat with a Left Click on a Trackpad" = "在觸控式軌跡板上按左鍵來重複";
+/* Cursor Gestures settings: help tag of the two repeat switches */
+"Keep holding the trigger after a gesture and left-click to run it again." = "完成手勢後繼續按住觸發鍵，再按左鍵即可再次執行。";
+/* Cursor Gestures settings: switch; drawing a new shape while repeating changes the action that repeats */
+"A New Shape Changes What Repeats" = "畫出新形狀時更改重複的動作";
+/* Cursor Gestures settings: colour well and slider of the line you see while you draw */
+"Line Color" = "線條顏色";
+"Line Width" = "線條寬度";
+/* Cursor Gestures settings: switch; when on, clicks that other software sends never act as triggers */
+"Use Only Clicks from Your Mouse or Trackpad" = "僅使用來自滑鼠或觸控式軌跡板的點按";
+/* Cursor Gestures settings: help tag and accessibility label of the button that puts one row back to its default */
+"Reset to Default" = "重置為預設值";
+/* Cursor Gestures settings: picker of what an ignored app blocks: every trigger, only mouse-button triggers, or only held-key triggers */
+"Triggers to Ignore" = "要忽略的觸發方式";
+"Every Trigger" = "所有觸發方式";
+"Mouse Buttons" = "滑鼠按鈕";
+/* Cursor Gestures settings: picker of when an ignored app counts: In Front (only while it is the front app) or Under the Pointer (only when a gesture starts over one of its windows) */
+"Ignore When" = "忽略時機";
+"In Front" = "位於最前方時";
+/* Cursor Gestures settings: button and title of the alert that adds back the ready-made gestures */
+"Restore Ready-Made Gestures" = "回復預先製作的手勢";
+"Ready-made gestures you deleted come back, unless one of your gestures already uses the same shape and trigger." = "你刪除的預先製作手勢會恢復，除非你的某個手勢已使用相同的形狀和觸發方式。";
+/* Cursor Gestures Shapes sheet: menu item on a shape you drew */
+"Rename or Redraw…" = "重新命名或重新繪製⋯";
+/* Cursor Gestures: hint when the name of a drawn shape is taken */
+"Another shape has this name." = "另一個形狀已使用此名稱。";
+/* Cursor Gestures: button of the alert shown when you open another gesture while the editor has unsaved changes; it keeps the editor as it is */
+"Keep Editing" = "繼續編輯";
+/* Cursor Gestures: alert before deleting a shape or an action that a gesture uses; %@ is its name */
+"Delete It?" = "要刪除嗎？";
+"Gestures that use “%@” stop working until you pick something else for them." = "使用「%@」的手勢會停止運作，直到你為它們選擇其他項目。";
+/* Cursor Gestures action sheet: its title when you edit an action of your own */
+"Edit Your Action" = "編輯你的動作";
+/* Cursor Gestures action sheet: picker of what your action does: press a shortcut, type text, open an app or open a website */
+"What It Does" = "執行內容";
+"Keyboard Shortcut" = "鍵盤快速鍵";
+"Typed Text" = "輸入文字";
+"Pick an App…" = "選擇 App⋯";
+/* Cursor Gestures action sheet: limit of the text an action types */
+"Up to 500 characters." = "最多 500 個字元。";
+/* Cursor Gestures action sheet: shown next to the shortcut button while it records */
+"Esc cancels." = "按 Esc 取消。";
+/* Cursor Gestures: names of the two side buttons a mouse usually has */
+"Back Button" = "返回按鈕";
+"Forward Button" = "往前按鈕";
+/* Cursor Gestures editor: hint under the field that learns which side button you use */
+"Point here and click the side button you want." = "將游標移到此處，然後按下你要使用的側鍵。";
+/* Cursor Gestures settings: one-line description under the page title */
+"Draw a shape with the pointer to run an action." = "用游標畫出形狀來執行動作。";
+/* Cursor Gestures settings: the tab that shows every gesture as a card */
+"Gestures" = "手勢";
+/* Cursor Gestures settings: notes under the titles of the General, Gestures, Shapes and Actions tabs */
+"Choose how the line looks, how closely a shape must match, and where gestures stay off." = "選擇線條的外觀、形狀需要多相符，以及哪些情況下關閉手勢。";
+"Click a gesture to edit it. Right-click it to duplicate or delete it." = "點按手勢來編輯。按右鍵來複製或刪除。";
+"Shapes you can draw. Right-click a shape you drew to rename, redraw or delete it." = "你可以繪製的形狀。在你繪製的形狀上按右鍵，即可重新命名、重新繪製或刪除。";
+"What a gesture can do. Right-click an action you made to edit or delete it." = "手勢可以執行的動作。在你製作的動作上按右鍵，即可編輯或刪除。";
+/* Cursor Gestures Actions tab: button and title of the sheet that makes an action of your own */
+"New Custom Action" = "新增自訂動作";
+/* Cursor Gestures editor: notes under the titles of the Shape, Trigger and Details steps */
+"Draw it with the pointer while you hold the trigger." = "按住觸發鍵，同時用游標繪製形狀。";
+"Hold these keys or this button while you draw. Add another trigger for a second way to start it." = "繪製時按住這些按鍵或此按鈕。加入另一個觸發方式，即可用第二種方式開始。";
+"Name the gesture and choose the apps it works in." = "為手勢命名，並選擇適用的 App。";
+/* Cursor Gestures editor: button that opens the next step; %@ is that step's title, such as Trigger */
+"Next: %@" = "下一步：%@";
+/* Cursor Gestures editor: label on a shape another gesture already uses with the same trigger */
+"In use" = "使用中";
+/* Focus on Hover, in Settings and the menu bar panel: label above the one delay slider, the wait before the hovered window comes to the front and gets the focus; %@ is a duration such as 100 ms */
+"Delay window focus for %@" = "延遲 %@ 後聚焦視窗";
+/* Menu bar panel: folded row under the Focus on Hover switch that holds the delay slider */
+"Focus Delay" = "聚焦延遲";
+/* Cursor Shaker: feature name in Settings → Cursor Control, its switch, its access window title and the menu bar panel switch; it nudges the pointer while the user is away so apps keep showing them as active */
+"Cursor Shaker" = "游標晃動器";
+"Cursor Shaker requires the Helper Tool. You can install it from General → Helper Tool." = "「游標晃動器」需要「輔助程式」。你可以從「一般」→「輔助程式」安裝。";
+/* Cursor Shaker: grey caption under its switch */
+"While you are away, the pointer moves one pixel and back, and the display stays on, so your apps keep showing you as active." = "你離開時，游標會移動一個像素再移回，顯示器也會保持開啟，讓你的 App 持續顯示你在線上。";
+/* Cursor Shaker: label of the picker for how long the user must be away before it starts; the choices are durations such as 1 min */
+"Start After" = "開始前等待";
+/* Cursor Shaker: text of its Accessibility access window */
+"MaCursorHelper needs Accessibility access to move the pointer while you are away. Choose Allow for Accessibility, then turn on MaCursorHelper in Privacy & Security → Accessibility." = "MaCursorHelper 需要「輔助使用」權限，才能在你離開時移動游標。請選擇「允許輔助使用」，然後在「隱私權與安全性」→「輔助使用」中開啟 MaCursorHelper。";
+/* Cursor Shaker: label of the picker for an optional click at the pointer while the user is away; the choices are Off, Left Click and Right Click */
+"Click" = "點按";
+/* Cursor Shaker: picker choice that turns its click or its scroll off */
+"Off" = "關閉";
+/* Cursor Shaker: click picker choice, a left mouse click at the pointer */
+"Left Click" = "按左鍵";
+/* Cursor Shaker: click picker choice, a right mouse click at the pointer */
+"Right Click" = "按右鍵";
+/* Cursor Shaker: label of the picker for an optional short scroll at the pointer while the user is away; the choices are Off, Down and Down and Up */
+"Scroll" = "捲動";
+/* Cursor Shaker: scroll picker choice, every scroll goes down */
+"Down" = "向下";
+/* Cursor Shaker: scroll picker choice, one scroll goes down and the next goes up, in turn */
+"Down and Up" = "向下再向上";
+/* Cursor Shaker: label of the picker that turns Cursor Shaker off after a set time (15 min to 8 h, or Never); the system writes the times */
+"Stop After" = "自動停止";
+/* Cursor Shaker: Stop After picker choice, it never turns off by itself */
+"Never" = "永不";
+/* Cursor Shaker: switch that turns it off on battery power once the charge is at this percentage or lower; %@ is a percentage such as 20 % */
+"Stop on battery at %@ or less" = "使用電池且電量為 %@ 或更低時停止";
+/* Cursor Shaker: switch that also shows the next tab in the front app while you are away */
+"Switch Tabs" = "切換標籤頁";
+/* Cursor Shaker: switch that makes the display darker while you are away */
+"Dim the Screen" = "調暗螢幕";
+/* Cursor Shaker: caption under the Switch Tabs and Dim the Screen switches */
+"Switch Tabs shows the next tab in the front app, at most once a minute. Dim the Screen makes the display darker while you are away and brings it back when you return." = "「切換標籤頁」會在最前方的 App 中顯示下一個標籤頁，每分鐘最多一次。「調暗螢幕」會在你離開時調暗顯示器，並在你回來時恢復。";
+/* Cursor Gestures settings: switch; while you draw, the name of the matching gesture and how well the stroke matches it in percent (for example “Mission Control · 92%”) show beside the pointer */
+"Show the Gesture Name and Match While You Draw" = "繪製時顯示手勢名稱與相符程度";
+/* Cursor Gestures: button in the Draw New Shape sheet; goes on to a screen where you draw the shape again to see whether it matches */
+"Next & Test" = "下一步並測試";
+/* Cursor Gestures: hint in the empty drawing area of the test screen in the Draw New Shape sheet */
+"Draw the shape again to test it." = "再畫一次形狀來測試。";
+/* Cursor Gestures: result on the test screen when your test stroke would run the shape; the number is how well it matches in percent (for example “Matches · 88%”) */
+"Matches · %lld%%" = "相符 · %lld%%";
+/* Cursor Gestures: result on the test screen when your test stroke would not run the shape; the number is how well it matches in percent (for example “Does Not Match · 52%”) */
+"Does Not Match · %lld%%" = "不相符 · %lld%%";
+/* Cursor Gestures: result on the test screen when your test stroke is smaller than the Minimum Size setting */
+"Too small to match." = "太小，無法比對。";
+/* Cursor Gestures: shape name for a short click of the middle button or a side button, with no stroke drawn; shown on its tile in the Shape step and the Shapes tab */
+"Short Click" = "短按";
+/* Cursor Gestures: shape family that holds Short Click; a chip and a group heading after Letters */
+"Clicks" = "點按";
+/* Cursor Gestures: label beside the pointer while you draw; %1$@ is the gesture name, %2$lld is how well the stroke matches in percent (for example “Mission Control · 88%”); write the percent the same way as in “Matches · %lld%%” */
+"%1$@ · %2$lld%%" = "%1$@ · %2$lld%%";
+"Under the Pointer" = "位於游標下方時";
+"Cursor Translator" = "游標翻譯";
+"Cursor Translator requires the Helper Tool. You can install it from General → Helper Tool." = "「游標翻譯」需要「輔助程式」。你可以從「一般」→「輔助程式」安裝。";
+"Click with the trigger to open a frame. The text inside it turns into your language and keeps up as it changes." = "使用觸發方式點按來打開框架。框架中的文字會翻譯成你的語言，並隨內容變化更新。";
+"Screen Recording access is missing. Allow MaCursor in Privacy & Security → Screen & System Audio Recording." = "缺少「螢幕錄影」權限。請在「隱私權與安全性」→「螢幕與系統錄音」中允許 MaCursor。";
+"Translate to" = "翻譯成";
+/* Cursor Translator: the button that opens Language & Region in System Settings; use Apple’s own name for the Translation Languages button */
+"Translation Languages…" = "翻譯語言⋯";
+"Frame Colors" = "框架顏色";
+"Screen Recording" = "螢幕錄影";
+"Accessibility" = "輔助使用";
+"Allow Screen Recording" = "允許螢幕錄影";
+"Download the languages you read in Language & Region → Translation Languages…, so Apple Translation can use them." = "請在「語言與地區」→「翻譯語言⋯」中下載你閱讀的語言，以便「Apple 翻譯」使用。";
+"A Cursor Gestures trigger uses the same keys and button. Cursor Translator takes it." = "某個「游標手勢」觸發方式使用了相同的按鍵和按鈕。將由「游標翻譯」優先使用。";
+"MaCursorHelper needs Accessibility access to see the trigger click and to keep the right-click menu of the app closed. Choose Allow for Accessibility, then turn on MaCursorHelper in Privacy & Security → Accessibility." = "MaCursorHelper 需要「輔助使用」權限，才能偵測觸發點按，並避免 App 的右鍵選單打開。請選擇「允許輔助使用」，然後在「隱私權與安全性」→「輔助使用」中開啟 MaCursorHelper。";
+"MaCursor needs Screen Recording access to read the text inside the frame. Nothing is saved, and the text goes only to the Translation Service you choose. Choose Allow Screen Recording, then turn on MaCursor in Privacy & Security → Screen & System Audio Recording." = "MaCursor 需要「螢幕錄影」權限，才能讀取框架中的文字。不會儲存任何內容，文字只會傳送到你選擇的翻譯服務。請選擇「允許螢幕錄影」，然後在「隱私權與安全性」→「螢幕與系統錄音」中開啟 MaCursor。";
+"Needs Screen Recording access" = "需要「螢幕錄影」權限";
+/* Cursor Translator: short messages in the name tag above the frame */
+"Reading…" = "正在讀取⋯";
+"Needs Screen Recording" = "需要螢幕錄影";
+"Cannot read the screen" = "無法讀取螢幕";
+"Could not read the text. Trying again…" = "無法讀取文字。正在重試⋯";
+"Translation is not available" = "無法使用翻譯";
+"No text here" = "這裡沒有文字";
+/* Cursor Translator: name tag of the frame; %1$@ is the language of the text on screen, %2$@ the language it is translated to (for example “Japanese → English”) */
+"%1$@ → %2$@" = "%1$@ → %2$@";
+/* Cursor Translator: the Frame picker; Frame Stays keeps the frame where you put it, Follows the Pointer moves it with the pointer */
+"Frame" = "框架";
+"Frame Stays" = "框架固定不動";
+"Follows the Pointer" = "跟隨游標";
+"Draw a frame with the trigger, or click to drop one. Drag its name tag to move it and its corner to resize it." = "使用觸發方式畫出框架，或點按來放置框架。拖移名稱標籤可移動框架，拖移角落可調整大小。";
+"Click with the trigger to open a frame that moves with the pointer. It reads when the pointer rests. Click again to close it." = "使用觸發方式點按，即可打開隨游標移動的框架。游標停下時就會讀取文字。再次點按即可關閉。";
+/* Cursor Translator: the Translation Service picker and the fields of an online service; DeepL, OpenAI, Google Gemini and Claude are names and stay as they are */
+"Translation Service" = "翻譯服務";
+"Apple Translation" = "Apple 翻譯";
+"OpenAI-Compatible" = "OpenAI 相容";
+"Claude-Compatible" = "Claude 相容";
+"Apple Translation needs macOS 15 or later." = "「Apple 翻譯」需要 macOS 15 或以上版本。";
+"API Key" = "API 金鑰";
+"Model" = "模型";
+"Server Address" = "伺服器位址";
+"Not needed for a local server" = "本機伺服器不需要填寫";
+/* Cursor Translator: short messages in the name tag when an online service cannot translate; %@ is the service name, for example “DeepL refused the key” */
+"%@ refused the key" = "%@ 拒絕了金鑰";
+"No connection" = "沒有連線";
+"%@ could not translate" = "%@ 無法翻譯";
+"%@ sent a reply that cannot be read" = "%@ 傳回了無法讀取的回應";
+/* Cursor Translator: the size and line spacing of the translated text, and the last item of the Model menu, which shows a field for a model name that is not in the list */
+"Text Size" = "文字大小";
+"Line Spacing" = "行距";
+"Custom Model" = "自訂模型";
+/* Cursor Translator on macOS 13: the same two Screen Recording texts, naming the macOS 13 pane “Screen Recording” in Privacy & Security */
+"Screen Recording access is missing. Allow MaCursor in Privacy & Security → Screen Recording." = "缺少「螢幕錄影」權限。請在「隱私權與安全性」→「螢幕錄影」中允許 MaCursor。";
+"MaCursor needs Screen Recording access to read the text inside the frame. Nothing is saved, and the text goes only to the Translation Service you choose. Choose Allow Screen Recording, then turn on MaCursor in Privacy & Security → Screen Recording." = "MaCursor 需要「螢幕錄影」權限，才能讀取框架中的文字。不會儲存任何內容，文字只會傳送到你選擇的翻譯服務。請選擇「允許螢幕錄影」，然後在「隱私權與安全性」→「螢幕錄影」中開啟 MaCursor。";
+
+/* Cursor Translator frame: no text was found, and this macOS version cannot read some languages (for example Arabic on macOS 14). %@ is a list of language names, such as “Arabic and Hindi”. */
+"No text found. This macOS version cannot read %@." = "找不到文字。此 macOS 版本無法讀取%@。";
+
+/* Cursor Translator frame: the name tag while macOS prepares its text reader, which can take a few minutes the first time or after macOS frees disk space */
+"Preparing…" = "正在準備⋯";
+
+/* Cursor Translator: the page language, in Settings and on the frame's name tag. “Translate from” is the setting next to “Translate to”; “Detect Language” is its first choice and lets MaCursor find the page language; “Auto: %@” shows the language it found, for example “Auto: German” */
+"Translate from" = "翻譯來源";
+"Detect Language" = "偵測語言";
+"Auto: %@" = "自動：%@";
+
+/* Cursor Translator: the first choice of “Translate to” in Settings. It follows the Mac's language; %@ is that language's name, for example “English (System Default)” */
+"%@ (System Default)" = "%@（系統預設值）";
+
+/* Cursor Capture: the Settings tab that takes a picture of the screen with a shortcut */
+"Cursor Capture" = "游標截圖";
+"Cursor Capture requires the Helper Tool. You can install it from General → Helper Tool." = "「游標截圖」需要「輔助程式」。你可以從「一般」→「輔助程式」安裝。";
+"Choose…" = "選擇⋯";
+"Desktop" = "桌面";
+"MaCursor needs Screen Recording access to take a picture of your screen. The picture stays on your Mac. Choose Allow Screen Recording, then turn on MaCursor in Privacy & Security → Screen & System Audio Recording." = "MaCursor 需要「螢幕錄影」權限，才能拍攝螢幕圖片。圖片只會留在你的 Mac 上。請選擇「允許螢幕錄影」，然後在「隱私權與安全性」→「螢幕與系統錄音」中開啟 MaCursor。";
+"MaCursor needs Screen Recording access to take a picture of your screen. The picture stays on your Mac. Choose Allow Screen Recording, then turn on MaCursor in Privacy & Security → Screen Recording." = "MaCursor 需要「螢幕錄影」權限，才能拍攝螢幕圖片。圖片只會留在你的 Mac 上。請選擇「允許螢幕錄影」，然後在「隱私權與安全性」→「螢幕錄影」中開啟 MaCursor。";
+"Waiting for access. This window updates as soon as MaCursor is allowed." = "正在等待權限。一旦允許 MaCursor，此視窗就會立即更新。";
+
+/* Settings, General, Menu Bar: the label above the list of the panel's items */
+"Panel Items" = "面板項目";
+"Drag an item to change its place in the panel. Turning an item off hides it from the panel, and its feature keeps working." = "拖移項目來更改其在面板中的位置。關閉項目會將其從面板中隱藏，但功能仍會繼續運作。";
+
+/* Cursor Capture editor: the tools that draw on the picture. Box draws an empty rectangle. Pixelate turns what it covers into coloured blocks */
+"Arrow" = "箭頭";
+"Box" = "方框";
+"Pixelate" = "像素化";
+
+/* Cursor Capture editor: more tools. Text types words on the picture. Number places the next number in a circle. Highlight is a marker pen. Crop cuts the picture smaller */
+"Text" = "文字";
+"Number" = "編號";
+"Highlight" = "螢光筆";
+"Crop" = "裁切";
+
+/* Settings > Cursor Capture: the switch card line, the Shortcuts tab, and the Capture Text rows */
+"Take a picture of your screen, with your cursor in it if you want." = "拍攝螢幕圖片，也可以選擇包含游標。";
+"Shortcuts" = "快速鍵";
+"Capture Text" = "擷取文字";
+"Copy Text" = "拷貝文字";
+"Text Copied" = "已拷貝文字";
+"No Text Found" = "找不到文字";
+"Drag a box, and the text in it goes to your clipboard. No picture is saved." = "拖移出方框，其中的文字就會放到剪貼板。不會儲存圖片。";
+"Filled Box" = "填滿方框";
+"Oval" = "橢圓形";
+"Pen" = "畫筆";
+"Select" = "選取";
+"Add Image" = "加入影像";
+"Background" = "背景";
+"Color" = "顏色";
+"Size" = "大小";
+"Save as…" = "儲存為⋯";
+"Done Editing" = "完成";
+"Zoom" = "縮放";
+"Zoom In" = "放大";
+"Zoom Out" = "縮小";
+"Fit Canvas" = "符合畫布大小";
+"Drag Me" = "拖移我";
+"Share" = "分享";
+"Pin" = "釘選";
+"Don't Save" = "不儲存";
+"Format:" = "格式：";
+"JPEG Image" = "JPEG 影像";
+"PNG Image" = "PNG 影像";
+"HEIC Image" = "HEIC 影像";
+"WebP Image" = "WebP 影像";
+"%lld pt" = "%lld pt";
+"%lld%%" = "%lld%%";
+"Hex" = "十六進位";
+"Alpha" = "Alpha";
+"Hue" = "色相";
+"R" = "R";
+"G" = "G";
+"B" = "B";
+"Add to My Colors" = "加入我的顏色";
+"My Colors" = "我的顏色";
+"More Colors" = "更多顏色";
+"Fewer Colors" = "較少顏色";
+"Pick a Color" = "選擇顏色";
+"Black" = "黑色";
+"Red" = "紅色";
+"Orange" = "橙色";
+"Yellow" = "黃色";
+"Green" = "綠色";
+"Teal" = "藍綠色";
+"Blue" = "藍色";
+"Purple" = "紫色";
+"Pink" = "粉紅色";
+"White" = "白色";
+"Arrow Style" = "箭頭樣式";
+"Text Style" = "文字樣式";
+"Spotlight Shape" = "聚光燈形狀";
+"Pixelate Style" = "像素化樣式";
+"Number Settings" = "編號設定";
+"Unlock Canvas" = "解鎖畫布";
+"Lock Canvas" = "鎖定畫布";
+"Spotlight Opacity" = "聚光燈不透明度";
+"Pixelate Strength" = "像素化強度";
+"Emoji" = "表情符號";
+"Starting Number:" = "起始編號：";
+"Standard" = "標準";
+"Fancy" = "花式";
+"Curved" = "弧形";
+"Double" = "雙向";
+"Rectangle" = "矩形";
+"Rounded Rectangle" = "圓角矩形";
+"Secure Blur" = "安全模糊";
+"Blur" = "模糊";
+"Black Out" = "塗黑";
+"Rounded" = "圓體";
+"Outlined" = "外框";
+"Mono" = "等寬";
+"Mono Box" = "等寬方框";
+"Rounded Box" = "圓角方框";
+"Freeform" = "自由形式";
+"Custom Ratio" = "自訂比例";
+"Original Ratio" = "原始比例";
+"1 : 1 (Square)" = "1 : 1（正方形）";
+"Ratio" = "比例";
+"Ratio Width" = "比例寬度";
+"Ratio Height" = "比例高度";
+"Swap Width and Height" = "對調寬度與高度";
+"Fill Color" = "填充顏色";
+"Transparent" = "透明";
+"Auto" = "自動";
+"Gray" = "灰色";
+"Custom Color…" = "自訂顏色⋯";
+"Rotate" = "旋轉";
+"Flip" = "翻轉";
+"Image size:" = "影像大小：";
+"%lld × %lld px" = "%1$lld × %2$lld px";
+"Snap to edges" = "貼齊邊緣";
+"Hold ⌘ to turn snapping on." = "按住 ⌘ 來開啟貼齊功能。";
+"Revert to Original" = "回復原狀";
+"Rotate image?" = "要旋轉影像嗎？";
+"Flip image?" = "要翻轉影像嗎？";
+"Flatten and Rotate" = "平面化並旋轉";
+"Flatten and Flip" = "平面化並翻轉";
+"This burns every mark into the picture, so you can no longer edit them. You cannot undo this." = "這會將所有標記合併到圖片中，之後無法再編輯。你無法還原此動作。";
+"Don't ask again" = "不要再詢問";
+"Width:" = "寬度：";
+"Height:" = "高度：";
+"pixels" = "像素";
+"percent" = "百分比";
+"Flatten Marks" = "平面化標記";
+"(Cannot be undone)" = "（無法還原）";
+"Resize" = "調整大小";
+"Keep Proportions" = "維持比例";
+"Take Screenshot" = "拍攝截圖";
+"Paste From Clipboard" = "從剪貼板貼上";
+"Choose From File…" = "從檔案選擇⋯";
+"Open" = "打開";
+"Top" = "頂端";
+"Bottom" = "底部";
+"Left" = "左側";
+"Right" = "右側";
+"Add New Preset…" = "加入新預設組⋯";
+"Add wallpaper" = "加入背景圖片";
+"Alignment" = "對齊方式";
+"Apply Previous Settings" = "套用先前的設定";
+"Auto Balance" = "自動平衡";
+"Automatically apply preset to all screenshots:" = "自動將預設組套用到所有截圖：";
+"Blurred desktop" = "模糊的桌面";
+"Blurred picture" = "模糊的圖片";
+"Bottom left" = "左下";
+"Bottom right" = "右下";
+"Clean" = "簡潔";
+"Dark blur" = "深色模糊";
+"Dark gray" = "深灰色";
+"Default Preset" = "預設的預設組";
+"Delete Preset" = "刪除預設組";
+"Delete this preset?" = "要刪除此預設組嗎？";
+"Desktop picture" = "桌面圖片";
+"Dusk" = "黃昏";
+"Gradients" = "漸層";
+"Inset" = "內縮";
+"Light gray" = "淺灰色";
+"Mint" = "薄荷";
+"Mist" = "薄霧";
+"My preset" = "我的預設組";
+"Night" = "夜晚";
+"Padding" = "邊距";
+"Pale blue" = "淡藍色";
+"Pale green" = "淡綠色";
+"Pale orange" = "淡橙色";
+"Pale red" = "淡紅色";
+"Pale violet" = "淡紫羅蘭色";
+"Pale yellow" = "淡黃色";
+"Preset options" = "預設組選項";
+"Presets" = "預設組";
+"Remove wallpaper" = "移除背景圖片";
+"Rose" = "玫瑰";
+"Sand" = "沙色";
+"Save as new preset" = "儲存為新預設組";
+"Save changes" = "儲存更改";
+"Shadow" = "陰影";
+"Soft" = "柔和";
+"Top left" = "左上";
+"Top right" = "右上";
+"Violet" = "紫羅蘭色";
+"Wallpaper" = "背景圖片";
+"Wallpapers" = "背景圖片";
+"Hold Command ⌘ to disable snapping." = "按住 Command ⌘ 來停用貼齊功能。";
+
+/* Settings > Cursor Capture, in CleanShot X's order: the tabs, the section headings and the rows. Auto-close is a switch; Interval is the time menu under it. Position on screen says where the card sits. Self-Timer interval is the wait before the picture. */
+"Quick Access" = "快速取用";
+"Screenshots" = "截圖";
+"Advanced" = "進階";
+"Sounds" = "聲音";
+"Export" = "輸出";
+"After Capture" = "擷取後";
+"Behavior" = "行為";
+"Capture" = "擷取";
+"Window Screenshots" = "視窗截圖";
+"Play sounds" = "播放聲音";
+"Export location" = "輸出位置";
+"Show Quick Access Overlay" = "顯示「快速取用」浮動面板";
+"Position on screen" = "螢幕上的位置";
+"Auto-close" = "自動關閉";
+"Interval" = "間隔";
+"Self-Timer interval" = "倒數計時間隔";
+"Show cursor on screenshots" = "在截圖中顯示游標";
+"Capture Area" = "擷取區域";
+"Capture Previous Area" = "擷取上次的區域";
+"Capture Fullscreen" = "擷取全螢幕";
+"Set the default save location used when saving from the Quick Access Overlay, After Capture, and other Save actions across the app." = "設定從「快速取用」浮動面板、「擷取後」和 App 中其他儲存動作進行儲存時所使用的預設位置。";
+"Decide what should happen after taking a screenshot." = "決定拍攝截圖後要執行的動作。";
+"After the Capture Area shortcut, press Space to pick a window. Press Space again to draw an area." = "按下「擷取區域」快速鍵後，按空白鍵來選擇視窗。再按一次空白鍵來框選區域。";
+"Action" = "動作";
+"Screenshot" = "截圖";
+"Copy file to clipboard" = "將檔案拷貝到剪貼板";
+"Open Annotate tool" = "打開標註工具";
+"Pin to the screen" = "釘選到螢幕";
+"Output" = "輸出";
+"File format" = "檔案格式";
+"Convert to sRGB profile" = "轉換為 sRGB 描述檔";
+"Scale Retina screenshots to 1x" = "將 Retina 截圖縮放為 1x";
+"Add 1px border to all screenshots" = "為所有截圖加入 1 像素邊框";
+"Background preset" = "背景預設組";
+"Apply Background Tool preset to all screenshots. You can create presets in the editor. Hold ⇧ Shift while capturing a screenshot to disable this option." = "將背景工具的預設組套用到所有截圖。你可以在編輯器中製作預設組。拍攝截圖時按住 ⇧ Shift 即可停用此選項。";
+"2 Seconds" = "2 秒";
+"5 Seconds" = "5 秒";
+"10 Seconds" = "10 秒";
+"15 Seconds" = "15 秒";
+"Self-Timer" = "倒數計時";
+"This works in Fullscreen or Self-Timer modes only." = "僅適用於「全螢幕」或「倒數計時」模式。";
+"Freeze screen when taking a screenshot" = "拍攝截圖時凍結螢幕";
+"With wallpaper" = "包含背景圖片";
+"Capture window shadow" = "擷取視窗陰影";
+"Hold ⇧ Shift while taking a screenshot to capture the window with wallpaper." = "拍攝截圖時按住 ⇧ Shift，即可擷取包含背景圖片的視窗。";
+"Crosshair" = "十字準線";
+"Crosshair Mode" = "十字準線模式";
+"Always enabled" = "一律啟用";
+"When ⌘ Command is pressed" = "按下 ⌘ Command 時";
+"Disabled" = "停用";
+"Show magnifier" = "顯示放大鏡";
+"To enable magnifier, you must enable Crosshair Mode first." = "若要啟用放大鏡，你必須先啟用「十字準線模式」。";
+"File Name" = "檔案名稱";
+"Ask for name after every capture" = "每次擷取後詢問名稱";
+"File name format" = "檔案名稱格式";
+"Customize…" = "自訂⋯";
+"Add “@2x” suffix to Retina screenshots" = "為 Retina 截圖加上「@2x」後綴";
+"This option improves compatibility with displaying Retina screenshots in third-party apps." = "此選項可改善在第三方 App 中顯示 Retina 截圖的相容性。";
+"Type text and drag elements to create a custom format:" = "輸入文字並拖移元素來製作自訂格式：";
+"Year" = "年";
+"Month (numeric)" = "月（數字）";
+"Day" = "日";
+"Window title" = "視窗標題";
+"App name" = "App 名稱";
+"Minutes" = "分";
+"Seconds" = "秒";
+"Auto-increment" = "自動遞增";
+"Remove illegal characters" = "移除不合規定的字元";
+"Restore Defaults" = "回復預設值";
+"Next number" = "下一個編號";
+"Name this screenshot" = "為此截圖命名";
+"Use Default Name" = "使用預設名稱";
+"Copy to clipboard" = "拷貝到剪貼板";
+"File & Image (default)" = "檔案與影像（預設）";
+"Image only" = "僅影像";
+"File only" = "僅檔案";
+"Adjust this option if you've encountered any issues with pasting from clipboard or clipboard managers." = "如果從剪貼板或剪貼板管理程式貼上時遇到問題，請調整此選項。";
+"Text Recognition" = "文字辨識";
+"Automatically Detect Language" = "自動偵測語言";
+"Keep line breaks" = "保留換行";
+"Detect links" = "偵測連結";
+"Arabic (Najdi)" = "阿拉伯文（內志）";
+"Chinese (Simplified)" = "中文（簡體）";
+"Chinese (Traditional)" = "中文（繁體）";
+"Norwegian (Bokmål)" = "挪威文（巴克摩）";
+"Norwegian (Nynorsk)" = "挪威文（耐諾斯克）";
+"Do you want to open this link?" = "要打開此連結嗎？";
+"Open Link in Browser" = "在瀏覽器中打開連結";
+"Never open links" = "永不打開連結";
+"Area Selection" = "區域選取";
+"Remember last selection" = "記住上次的選取範圍";
+"Keep styling" = "保留樣式";
+"Date" = "日期";
+"Capture History" = "截圖記錄";
+"Keep history" = "保留記錄";
+"1 day" = "1 天";
+"3 days" = "3 天";
+"1 week" = "1 週";
+"1 month" = "1 個月";
+"You can restore old files with “Capture History” option from the menu bar." = "你可以使用選單列中的「截圖記錄」選項來回復舊檔案。";
+"Capture History..." = "截圖記錄⋯";
+"Capture History is disabled." = "截圖記錄已停用。";
+"No files to restore..." = "沒有可回復的檔案⋯";
+"Clear History..." = "清除記錄⋯";
+"Are you sure you want to delete all files from history?" = "確定要刪除記錄中的所有檔案嗎？";
+
+/* Settings > Cursor Capture > Quick Access: the Appearance and Behavior rows, the Auto-close interval choices, and the card with no heading. Overlay is the small card shown after a capture. ⌥ is the Option key. "Export location" names the row on the General tab */
+"Move to active screen" = "移到使用中的螢幕";
+"Active screen is the screen where your cursor is pointing." = "使用中的螢幕是游標所在的螢幕。";
+"Overlay size" = "浮動面板大小";
+"Save and Close" = "儲存並關閉";
+"5 seconds" = "5 秒";
+"10 seconds" = "10 秒";
+"15 seconds" = "15 秒";
+"30 seconds" = "30 秒";
+"1 minute" = "1 分鐘";
+"2 minutes" = "2 分鐘";
+"5 minutes" = "5 分鐘";
+"10 minutes" = "10 分鐘";
+"Close after dragging" = "拖移後關閉";
+"Hold ⌥ (option) to keep the item on Overlay after dragging." = "按住 ⌥（Option）可在拖移後將項目保留在浮動面板上。";
+"Hold ⌥ (option) to close the item from Overlay after dragging." = "按住 ⌥（Option）可在拖移後從浮動面板關閉項目。";
+"Save button behavior" = "「儲存」按鈕的行為";
+"Save to \"Export location\"" = "儲存到「輸出位置」";
+"Ask for destination" = "詢問目標位置";
+"Press with ⌥ (option) to choose the destination." = "按住 ⌥（Option）並點按來選擇目標位置。";
+"Press with ⌥ (option) to use 'Export Location' without asking." = "按住 ⌥（Option）並點按，即可直接使用「輸出位置」而不詢問。";
+"Search Themes" = "搜尋主題";
+
+/* Welcome window, version 2 */
+"MaCursor gives you control over system cursors on macOS. On the next pages you can turn on extra features, or skip them." = "MaCursor 讓你掌控 macOS 的系統游標。你可以在後續頁面中開啟額外功能，或略過這些功能。";
+"Cursor Look" = "游標外觀";
+"When enabled, a soft drop shadow is drawn under the cursor. The shadow appears while a cursor theme is applied." = "啟用時，游標下方會繪製柔和的陰影。套用游標主題時才會顯示陰影。";
+"Features on this page need Accessibility access for MaCursorHelper. If it is missing, choose Grant Permission to open System Settings." = "此頁面的功能需要 MaCursorHelper 的「輔助使用」權限。如果缺少權限，請選擇「授予權限」來打開「系統設定」。";
+"Features on this page need Screen Recording access for MaCursor. Cursor Translator also needs Accessibility access for MaCursorHelper. If access is missing, choose Grant Permission to open System Settings." = "此頁面的功能需要 MaCursor 的「螢幕錄影」權限。「游標翻譯」還需要 MaCursorHelper 的「輔助使用」權限。如果缺少權限，請選擇「授予權限」來打開「系統設定」。";
+"Press the shortcut to take a picture of your screen." = "按下快速鍵來拍攝螢幕圖片。";
+"This feature needs the Finder extension and Full Disk Access for MaCursor. If either is missing, choose Grant Permission to open System Settings." = "此功能需要 Finder 延伸功能以及 MaCursor 的「完全取用磁碟」權限。如果缺少任一項，請選擇「授予權限」來打開「系統設定」。";
+"Help Writronic keep growing" = "協助 Writronic 持續成長";
+"If you would like to support development, you can donate on the Writronic website." = "如果你想支持開發，可以在 Writronic 網站上贊助。";
+"Thank you for being here." = "感謝你的支持。";
+"A star on GitHub also helps more people find MaCursor, and it means a lot." = "在 GitHub 上給個星號，也能幫助更多人找到 MaCursor，對我們意義重大。";
+"Give a Star" = "給個星號";
+/* Welcome window: button at the end of an access line whose dot is red; it opens System Settings at that access */
+"Grant Permission" = "授予權限";
+/* Welcome window: what VoiceOver reads after the name of an access whose dot is red */
+"Access not granted" = "未取得權限";
+
+/* Welcome window: line under the cards on pages 2 to 4 while the Helper Tool is installed but not running. MaCursor starts it again when it opens. */
+"The Helper Tool is not running. Quit and reopen MaCursor to start it." = "「輔助程式」未在執行。請結束並重新打開 MaCursor 來啟動它。";
+
+"Hide desktop icons while capturing" = "擷取時隱藏桌面圖像";
+
+"Left Button" = "左鍵";
+"Hold a key with the left or right button, so normal clicks still work." = "請搭配左鍵或右鍵按住一個按鍵，讓一般點按仍可正常使用。";
+"A Cursor Capture shortcut uses the same keys and button. Cursor Capture takes it." = "某個「游標截圖」快速鍵使用了相同的按鍵和按鈕。將由「游標截圖」優先使用。";
+
+/* Trail style: copies of the cursor picture left at the pointer's recent places, like Windows pointer trails */
+"Echoes" = "殘影";
+
+/* Cursor Gestures: short lines under the actions that run a Cursor Capture command from the menu bar panel. The last line is shared by the actions that switch Cursor Shadow, Focus on Hover, Cursor Translator, Cursor Shaker, Cursor Trails and Per-App Themes */
+"Take a picture of the same area again" = "再次拍攝同一區域的圖片";
+"Take a picture of the screen under the pointer" = "拍攝游標所在螢幕的圖片";
+"Choose a part, and the picture is taken after a wait" = "選擇一個部分，等待片刻後拍攝圖片";
+"Copy the text in the part you choose" = "拷貝所選部分中的文字";
+"Open a picture file in the editor" = "在編輯器中打開圖片檔案";
+"Open the picture on the clipboard in the editor" = "在編輯器中打開剪貼板上的圖片";
+"Keep a picture on top of your windows" = "讓圖片保持在視窗最上層";
+"See the pictures you took before" = "查看你先前拍攝的圖片";
+"Turn it on, or off when it is on" = "開啟，或在已開啟時關閉";
+
+/* Cursor Trails, Echoes style: the two choices of the Colors drop-down. "Use Colors on Glow" puts the chosen colours on the glow only; "Use Colors with Style" also fills the copies of the cursor with them */
+"Use Colors on Glow" = "將顏色用於光暈";
+"Use Colors with Style" = "將顏色用於樣式";
+
+/* Settings > Cursor Capture > Shortcuts and Cursor Translator: one row per part of a trigger. Hold Keys are the modifier keys held with the key or the click. Record Key is the empty key field; Press a key… shows while it records. Result is the last row and reads the whole trigger, for example "⌃ + ⇧ + 4 or ⌃ + ⇧ + Right Click"; %1$@ is the keyboard shortcut and %2$@ the click */
+"Hold Keys" = "按住按鍵";
+"Mouse Button" = "滑鼠按鈕";
+"Result" = "結果";
+"Record Key" = "錄製按鍵";
+"Press a key…" = "請按下按鍵⋯";
+"Middle Click" = "按中鍵";
+"%1$@ or %2$@" = "%1$@ 或 %2$@";
+"Hold ⌃ or ⌘, and pick a shortcut that macOS and most apps do not use." = "按住 ⌃ 或 ⌘，並選擇 macOS 和大部分 App 未使用的快速鍵。";
+"Clear Keyboard Shortcut" = "清除鍵盤快速鍵";
+
+/* Cursor Board (clipboard history): the Settings tab, its General, Shortcuts, Panel and Ignored Apps tabs, the Cursor Gestures action, and the list of copied items next to the pointer. "Pinned" and "Picture" are VoiceOver labels on a card. "%lld items" is a choice of "Keep up to". */
+"Cursor Board" = "游標剪貼板";
+"Keep what you copy, and paste it from a list next to your pointer." = "保留你拷貝的內容，並從游標旁的列表中貼上。";
+"Cursor Board requires the Helper Tool. You can install it from General → Helper Tool." = "「游標剪貼板」需要「輔助程式」。你可以從「一般」→「輔助程式」安裝。";
+"Panel" = "面板";
+"History" = "記錄";
+"Copies are saved on this Mac and are still there after a restart." = "拷貝的內容會儲存在這部 Mac 上，重新啟動後仍會保留。";
+"Copies are kept only while MaCursor runs. Nothing is saved on this Mac." = "拷貝的內容只會在 MaCursor 執行時保留。不會在這部 Mac 上儲存任何內容。";
+"Keep history for" = "記錄保留時間";
+"Older items are removed automatically. Pinned items stay." = "較舊的項目會自動移除。已釘選的項目會保留。";
+"3 months" = "3 個月";
+"6 months" = "6 個月";
+"1 year" = "1 年";
+"Forever" = "永久";
+"Keep up to" = "最多保留";
+"When the list is full, the oldest item goes." = "列表已滿時，會移除最舊的項目。";
+"%lld items" = "%lld 個項目";
+"Keeps text, links and pictures. Pictures over 32 MB are not kept." = "保留文字、連結和圖片。不會保留超過 32 MB 的圖片。";
+"Delete all copied items? Pinned items stay." = "要刪除所有拷貝的項目嗎？已釘選的項目會保留。";
+"Show Recent Items" = "顯示最近使用過的項目";
+"List Next to the Pointer" = "游標旁的列表";
+"Items in list" = "列表中的項目數";
+"→ or scrolling down shows older items. ← or scrolling up goes back." = "按 → 或向下捲動可顯示較舊的項目。按 ← 或向上捲動可返回。";
+"No apps yet." = "尚無 App。";
+"Copies from these apps are never kept." = "永不保留從這些 App 拷貝的內容。";
+"Copies an app marks as secret, such as passwords, are always skipped, from any app." = "無論來自哪個 App，被 App 標示為機密的拷貝內容（例如密碼）一律會略過。";
+"Show your last copies next to the pointer" = "在游標旁顯示你最近拷貝的內容";
+"Paste as Plain Text" = "貼上為純文字";
+"Unpin" = "取消釘選";
+"No copied items yet." = "尚無拷貝的項目。";
+"Newer items" = "較新的項目";
+"Older items" = "較舊的項目";
+"Pinned" = "已釘選";
+"Picture" = "圖片";
+"Show Cursor Board" = "顯示游標剪貼板";
+"The Cursor Gestures action “Show Cursor Board” also opens the panel." = "「游標手勢」的「顯示游標剪貼板」動作也可以打開面板。";
+"Side Panel" = "側邊面板";
+"Position" = "位置";
+"Open at screen edge" = "在螢幕邊緣打開";
+"Push the pointer against the left edge of the screen to open the panel." = "將游標推向螢幕左側邊緣來打開面板。";
+"Push the pointer against the right edge of the screen to open the panel." = "將游標推向螢幕右側邊緣來打開面板。";
+"Push the pointer against the bottom edge of the screen to open the panel." = "將游標推向螢幕底部邊緣來打開面板。";
+"macOS uses this edge for the Dock, the menu bar or Stage Manager, so the panel does not open there. The click and the gesture still open it." = "macOS 將此邊緣用於 Dock、選單列或「幕前調度」，因此面板不會在該處打開。點按和手勢仍可打開面板。";
+"Close Cursor Board" = "關閉游標剪貼板";
+"Keep open" = "保持打開";
+"Move: open near the pointer" = "移動：在游標附近打開";
+"Cursor Board Settings" = "游標剪貼板設定";
+"No items match." = "沒有相符的項目。";
+"Open the panel at the screen edge" = "在螢幕邊緣打開面板";
+"Search Cursor Board" = "搜尋游標剪貼板";
+"The panel and the list follow MaCursor’s Appearance setting (System, Light or Dark)." = "面板和列表會依照 MaCursor 的「外觀」設定（系統、淺色或深色）。";
+"MaCursorHelper needs Accessibility access to paste into the app in front. The item is already on the clipboard, so ⌘V pastes it now. Choose Allow for Accessibility, then turn on MaCursorHelper in Privacy & Security → Accessibility." = "MaCursorHelper 需要「輔助使用」權限，才能貼到最前方的 App。該項目已在剪貼板上，因此現在按 ⌘V 即可貼上。請選擇「允許輔助使用」，然後在「隱私權與安全性」→「輔助使用」中開啟 MaCursorHelper。";
+"Add File Type…" = "加入檔案類型⋯";
+"Remove File Type" = "移除檔案類型";
+"Add File Type" = "加入檔案類型";
+"Extension" = "副檔名";
+"Add" = "加入";
+"Menu Name" = "選單名稱";
+"This name is already used." = "此名稱已使用。";
+"The file name can’t contain “/” or “:”." = "檔案名稱不能包含「/」或「:」。";
+"This file name is too long." = "此檔案名稱太長。";
+"The extension can use up to 16 letters, numbers, - or _." = "副檔名最多可使用 16 個字母、數字、- 或 _。";
+"Edit…" = "編輯⋯";
+"Edit File Type" = "編輯檔案類型";
+"Are you sure you want to delete “%@”?" = "確定要刪除「%@」嗎？";
+/* Alert after a library window drop that held something other than a .cursor file. Use macOS's own File menu name and this file's "Convert Theme..." text. */
+"To convert this, use File > Convert Theme…" = "若要轉換此項目，請使用「檔案」>「轉換主題⋯」";
+/* Settings > General: the Import Settings and Export Settings cards, and the Export and Import windows for a .macursor settings file. %@ is a file name or a list of names. "MaCursor Settings" is the suggested file name in the Save panel. */
+"Import Settings" = "輸入設定";
+"Export Settings" = "輸出設定";
+"Import…" = "輸入⋯";
+"Export…" = "輸出⋯";
+"Import Settings…" = "輸入設定⋯";
+"Export Settings…" = "輸出設定⋯";
+"Choose what goes into the file." = "選擇要放入檔案的內容。";
+"Choose what to import from “%@”." = "選擇要從「%@」輸入的內容。";
+"Your API keys stay on this Mac." = "你的 API 金鑰會留在這部 Mac 上。";
+"This is too big for one file. Untick some themes or history." = "內容太大，無法放入一個檔案。請取消勾選部分主題或記錄。";
+"MaCursor could not export the settings." = "MaCursor 無法輸出設定。";
+"MaCursor could not read this settings file." = "MaCursor 無法讀取此設定檔案。";
+"This file is from a newer version of MaCursor. Update MaCursor, then try again." = "此檔案來自較新版本的 MaCursor。請更新 MaCursor，然後再試一次。";
+"Import?" = "要輸入嗎？";
+"Settings that are replaced: %@" = "將被取代的設定：%@";
+"You can’t undo this." = "你無法還原此動作。";
+"Import finished." = "輸入完成。";
+"MaCursor could not import: %@" = "MaCursor 無法輸入：%@";
+"Shortcuts already used by another feature were cleared: %@" = "已清除其他功能正在使用的快速鍵：%@";
+"MaCursor Settings" = "MaCursor 設定";
+/* Edit Theme pane: label of the cursor type picker */
+"Cursor Type" = "游標類型";
+/* Edit Theme pane: label of the frame count field */
+"Frame Count" = "影格數";
+/* Edit Theme pane: label of the frame duration field, in seconds */
+"Frame Duration" = "影格時間長度";
+/* Edit Theme pane: label of the hot spot X coordinate field */
+"X" = "X";
+/* Edit Theme pane: label of the hot spot Y coordinate field */
+"Y" = "Y";
+/* Edit Theme pane: title of the box that holds the hot spot and animation fields */
+"Animation and Hot Spot" = "動畫與作用點";
+/* Edit Theme pane: title of the alert shown before Clear Slot removes the cursor */
+"Clear This Slot?" = "要清除此欄位嗎？";
+/* Edit Theme pane: message of the Clear Slot alert. The removal happens on Save. */
+"The cursor in this slot is removed from the theme when you save." = "儲存時，此欄位中的游標會從主題中移除。";
+/* Import and Export Settings windows: tick box for the cursor themes in the file */
+"Themes" = "主題";
+/* Import Settings window: grey text after a theme name when this Mac has a theme with the same name */
+"Replaces yours" = "取代你的主題";
+/* Import? confirm: %@ is a list of theme names */
+"Themes that are replaced: %@" = "將被取代的主題：%@";
+/* Import? confirm: shown when a ticked theme is new on this Mac */
+"New themes are added." = "會加入新主題。";
+/* Import Settings window: red line while an Edit Theme window is open and Themes is ticked */
+"Close the Edit Theme window, then try again." = "請關閉「編輯主題」視窗，然後再試一次。";
+/* Import and Export Settings windows: the history tick box under Cursor Board */
+"Cursor Board History" = "游標剪貼板記錄";
+/* Export Settings window: caption under Capture History */
+"Your past screenshots. Anyone who gets the file can see them." = "你過去的截圖。任何取得此檔案的人都能看到。";
+/* Export Settings window: caption under Cursor Board History */
+"Your copied text and pictures. Anyone who gets the file can see them." = "你拷貝的文字和圖片。任何取得此檔案的人都能看到。";
+/* Import Settings window: caption under each history tick box; Keep history is the setting's name */
+"Items older than your Keep history setting are not added." = "不會加入超過「保留記錄」設定期限的項目。";
+/* Import Settings result: Capture History was ticked but nothing was added; Keep history is the setting's name and Disabled its value */
+"Capture History was not added: Keep history is set to Disabled." = "未加入截圖記錄：「保留記錄」已設為「停用」。";
+/* Import Settings result: Cursor Board History was ticked but nothing was added; Keep history is the setting's name, a switch that is off */
+"Cursor Board History was not added: Keep history is off." = "未加入游標剪貼板記錄：「保留記錄」已關閉。";
+/* Settings > Cursor Gestures > New Custom Action: the What It Does choice that opens any link, such as a web page or an app's link */
+"Open Link" = "打開連結";
+/* Settings > Cursor Gestures > New Custom Action: placeholder of the field for the link to open */
+"Link Address" = "連結位址";
+/* Settings > Cursor Gestures > New Custom Action: the What It Does choice that runs an AppleScript */
+"Run AppleScript" = "執行 AppleScript";
+/* Settings > Cursor Gestures > New Custom Action: placeholder of the field for the AppleScript text */
+"Script" = "工序指令";
+/* Settings > Cursor Gestures > New Custom Action: button that picks an AppleScript file */
+"Pick a Script File…" = "選擇工序指令檔案⋯";
+/* Settings > Cursor Gestures > New Custom Action: note under the script field; macOS asks for Automation permission the first time */
+"Up to 500 characters, or a script file. The first time a script controls an app, macOS asks you to allow it." = "最多 500 個字元，或一個工序指令檔案。工序指令首次控制 App 時，macOS 會要求你允許。";
+/* Settings > Cursor Gestures > New Custom Action: the What It Does choice that runs a shortcut from the Shortcuts app, not a keyboard shortcut */
+"Run Shortcut" = "執行捷徑";
+/* Settings > Cursor Gestures > New Custom Action: first item of the menu of shortcuts from the Shortcuts app */
+"Pick a Shortcut…" = "選擇捷徑⋯";
+/* Settings > Cursor Gestures > New Custom Action: note shown when the Shortcuts app lists no shortcuts */
+"No shortcuts found in the Shortcuts app." = "在「捷徑」App 中找不到捷徑。";
+/* Settings > Cursor Gestures > New Custom Action: placeholder of the field for the name of a shortcut from the Shortcuts app */
+"Shortcut Name" = "捷徑名稱";
+/* Settings > Cursor Gestures > New Custom Action: the What It Does choice that runs a command in the shell (zsh) */
+"Run Shell Command" = "執行 Shell 指令";
+/* Settings > Cursor Gestures > New Custom Action: placeholder of the field for the shell command */
+"Command" = "指令";
+/* Import Settings: note under Cursor Gestures; gestures can open apps and links, and run scripts and commands */
+"Gestures can open apps and links, and run scripts and commands. Import only files you trust." = "手勢可以打開 App 和連結，並執行工序指令和指令。請只輸入你信任的檔案。";
+
+/* Import Settings: message of the script alert; below it the alert lists each action's name and its first lines */
+"These actions run with your rights and can change or delete your files. Import only files you trust." = "這些動作會以你的權限執行，並可能更改或刪除你的檔案。請只輸入你信任的檔案。";
+
+/* Import Settings: first button of the script alert; imports the file even though it has script and command actions */
+"Import Anyway" = "仍要輸入";
+
+/* Import Settings: last line of the script alert's action list when it has more than 5 actions; %lld is how many are not listed */
+"and %lld more" = "還有 %lld 個";
+
+/* Main window tab list: grey line under Cursor Control › Cursor Control */
+"Scale, hand and shadow" = "縮放、慣用手和陰影";
+
+/* Main window tab list: grey line under Cursor Control › Per-App Themes */
+"A theme for each app" = "為每個 App 設定主題";
+
+/* Main window tab list: grey line under Cursor Control › Theme Automation */
+"Follow Light, Dark or the clock" = "依照淺色、深色或時間";
+
+/* Main window tab list: grey line under Cursor Control › Focus on Hover */
+"Focus follows the pointer" = "焦點跟隨游標";
+
+/* Main window tab list: grey line under Cursor Control › Cursor Shaker */
+"Start, stop and shortcut" = "開始、停止和快速鍵";
+
+/* Main window tab list: grey line under Cursor Capture › General */
+"Sounds, export, after capture" = "聲音、輸出、擷取後";
+
+/* Main window tab list: grey line under Cursor Capture › Shortcuts */
+"Area, previous area, fullscreen" = "區域、上次的區域、全螢幕";
+
+/* Main window tab list: grey line under Cursor Capture › Quick Access */
+"Where the overlay sits" = "浮動面板的位置";
+
+/* Main window tab list: grey line under Cursor Capture › Screenshots */
+"Format, cursor, freeze" = "格式、游標、凍結";
+
+/* Main window tab list: grey line under Cursor Capture › Advanced */
+"File name and history" = "檔案名稱和記錄";
+
+/* Main window tab list: grey line under Cursor Board › General */
+"How long and how many" = "保留時間和數量";
+
+/* Main window tab list: grey line under Cursor Board › Shortcuts */
+"Recent items and the panel" = "最近使用過的項目和面板";
+
+/* Main window tab list: grey line under Cursor Board › Panel */
+"Position and screen edge" = "位置和螢幕邊緣";
+
+/* Main window tab list: grey line under Cursor Board › Ignored Apps */
+"Apps Cursor Board skips" = "游標剪貼板略過的 App";
+
+/* Main window tab list: grey line under Cursor Gestures › General */
+"Line, color, strictness" = "線條、顏色、嚴格程度";
+
+/* Main window tab list: grey line under Cursor Gestures › Gestures */
+"Search and add gestures" = "搜尋和加入手勢";
+
+/* Main window tab list: grey line under Cursor Gestures › Shapes */
+"Draw and name shapes" = "繪製和命名形狀";
+
+/* Main window tab list: grey line under Cursor Gestures › Actions */
+"Make your own actions" = "製作你自己的動作";
+
+/* Main window tab list: grey line under Right-Click Menu › Main Menu; the three names are the other tabs */
+"Open With, New File, Common Apps" = "打開檔案的應用程式、新增檔案、常用 App";
+
+/* Main window tab list: grey line under Right-Click Menu › Actions */
+"Copy path, hide and unhide files" = "拷貝路徑、隱藏和取消隱藏檔案";
+
+/* Main window tab list: grey line under Right-Click Menu › New File */
+"File types for New File" = "「新增檔案」的檔案類型";
+
+/* Main window tab list: grey line under Right-Click Menu › Open With */
+"Apps for the selected files" = "用於所選檔案的 App";
+
+/* Main window tab list: grey line under Right-Click Menu › Common Apps */
+"Apps for the current folder" = "用於目前檔案夾的 App";
+
+/* Main window tab list: grey line under Settings › General */
+"Appearance, language, updates" = "外觀、語言、更新";
+
+/* Main window tab list: grey line under Settings › About */
+"Version and license" = "版本和許可證";
+
+/* Main window: explainer card at the top of Cursor Control › Cursor Control */
+"Choose how big the cursor is, which hand it is drawn for and whether it casts a shadow." = "選擇游標的大小、適合哪隻手使用，以及是否顯示陰影。";
+
+/* Main window: explainer card at the top of Cursor Control › Cursor Shaker */
+"Choose when the shaker starts and stops, and which shortcut runs it." = "選擇晃動器開始和停止的時機，以及執行它的快速鍵。";
+
+/* Main window: explainer card at the top of Cursor Capture › General */
+"Choose the sounds, where files go and what happens right after a capture." = "選擇聲音、檔案的存放位置，以及擷取後立即執行的動作。";
+
+/* Main window: explainer card at the top of Cursor Capture › Shortcuts */
+"Give each kind of capture a keyboard shortcut or a mouse button." = "為每種擷取方式指定鍵盤快速鍵或滑鼠按鈕。";
+
+/* Main window: explainer card at the top of Cursor Capture › Quick Access */
+"The overlay shows your latest capture. Choose where it sits on the screen." = "浮動面板會顯示你最近的擷取內容。選擇它在螢幕上的位置。";
+
+/* Main window: explainer card at the top of Cursor Capture › Screenshots */
+"Choose the file format and what a screenshot includes." = "選擇檔案格式以及截圖包含的內容。";
+
+/* Main window: explainer card at the top of Cursor Capture › Advanced */
+"Choose how files are named and how long Capture keeps its history." = "選擇檔案的命名方式，以及「游標截圖」保留記錄的時間。";
+
+/* Main window: explainer card at the top of Cursor Board › General */
+"Choose how long Cursor Board keeps what you copy, and how many items it holds." = "選擇「游標剪貼板」保留拷貝內容的時間，以及可容納的項目數。";
+
+/* Main window: explainer card at the top of Cursor Board › Shortcuts */
+"Set the shortcuts that show recent items and the Cursor Board panel." = "設定用來顯示最近使用過的項目和「游標剪貼板」面板的快速鍵。";
+
+/* Main window: explainer card at the top of Cursor Board › Panel */
+"Choose where the side panel opens." = "選擇側邊面板打開的位置。";
+
+/* Main window: explainer card at the top of Cursor Board › Ignored Apps */
+"Cursor Board does not keep what you copy in these apps." = "「游標剪貼板」不會保留你在這些 App 中拷貝的內容。";
+
+/* Main window: explainer card at the top of Settings › General */
+"Choose how MaCursor looks, which language it uses and how it keeps itself up to date." = "選擇 MaCursor 的外觀、使用的語言，以及保持最新版本的方式。";
+
+/* Main window: heading of the Overview, the first page */
+"Overview" = "概覽";
+
+/* Main window: Overview section header over the Capture, Board, Translator, Gestures and Right-Click Menu cards */
+"Cursor Tools" = "游標工具";
+
+/* Main window: status line on the Right-Click Menu card when the Finder extension is off */
+"Needs the Finder extension" = "需要 Finder 延伸功能";
+
+/* Main window: status line on the Right-Click Menu card when Full Disk Access is missing */
+"Needs Full Disk Access" = "需要「完全取用磁碟」權限";
+
+/* Cursor Translator: name tag text when a translation language is not downloaded; “MaCursor › Cursor Translator › Translation Languages…” is the way to that button in the main window */
+"Language not downloaded. Open MaCursor › Cursor Translator › Translation Languages…" = "尚未下載語言。請打開 MaCursor ›「游標翻譯」›「翻譯語言⋯」";
+
+/* Cursor Translator: name tag text when an online service has no key or no server address; %@ is the service name, for example “DeepL”; “MaCursor › Cursor Translator” is the page in the main window */
+"Add your %@ key in MaCursor › Cursor Translator" = "請在 MaCursor ›「游標翻譯」中加入你的 %@ 金鑰";
+"Add the server address in MaCursor › Cursor Translator" = "請在 MaCursor ›「游標翻譯」中加入伺服器位址";
+
+/* Welcome window: text of the last page; the main MaCursor window holds every feature page and Settings */
+"You can change any of this later in the main MaCursor window." = "你稍後可以在 MaCursor 主視窗中更改這些設定。";
+
+/* Welcome window: text of the warning shown before the window closes; the main MaCursor window holds every feature page and Settings */
+"You can change these features in the main MaCursor window. This window opens again only after Reset All Settings." = "你可以在 MaCursor 主視窗中更改這些功能。只有在重置所有設定後，此視窗才會再次打開。";
+
+/* Alert title before a cursor theme is deleted */
+"Delete “%@”?" = "要刪除「%@」嗎？";
+
+/* Settings › General › Appearance switch: shows each cursor's system identifier (such as cursor.3) under its name */
+"Show Cursor Identifiers" = "顯示游標識別碼";
+
+/* Cursor Themes top bar button (label and tooltip) that opens the Theme Gallery page, and that page's title in the top bar */
+"Theme Gallery" = "主題圖庫";
+
+/* Theme Gallery card button that downloads a theme and adds it to Cursor Themes, like Get in the App Store */
+"Get" = "取得";
+
+/* Theme Gallery card button, disabled, shown once the theme is in Cursor Themes */
+"In Library" = "已在資料庫中";
+
+/* Theme Gallery title when the theme list cannot be downloaded */
+"Cannot Load the Gallery" = "無法載入圖庫";
+
+/* Theme Gallery help line under “Cannot Load the Gallery” */
+"Check your internet connection, then try again." = "請檢查你的網際網路連線，然後再試一次。";
+
+/* Theme Gallery card line after Get failed */
+"Could not add this theme." = "無法加入此主題。";
+
+/* Theme Gallery title in the right pane when the selected theme's cursors cannot be shown */
+"Cannot Load the Preview" = "無法載入預覽";
+
+/* Theme Gallery line under “Cannot Load the Preview” */
+"MaCursor could not download or open this theme." = "MaCursor 無法下載或打開此主題。";
+
+/* Theme Gallery right pane line before a theme is clicked */
+"Select a theme to see its cursors." = "選擇主題來檢視其中的游標。";
+
+/* Overview: line on the Theme Gallery card, right of the Cursor Themes card */
+"Find more cursor themes and add them to your library." = "尋找更多游標主題並加入你的資料庫。";
+
+/* Overview: button on the Theme Gallery card that opens the Theme Gallery page */
+"Browse Gallery…" = "瀏覽圖庫⋯";
+
+/* Trail style: five-pointed stars that spin away from the pointer */
+"Star" = "星星";
+
+/* Trail style: round bubbles (rings) that float up from the pointer */
+"Bubble" = "泡泡";
+
+/* Trail style: glowing dots that add up to a bright neon light where they overlap */
+"Neon" = "霓虹";
+
+/* Trail style: snowflakes that drift down from the pointer */
+"Snow" = "雪";
+
+/* Trail style: small hearts that float up from the pointer */
+"Heart" = "愛心";
+
+/* Trail style: flickering bolts that fly out from the pointer */
+"Lightning" = "閃電";
+
+/* Trail style: four-pointed twinkles that grow and shrink around the pointer */
+"Magic" = "魔法";
+
+/* Cursor Highlight: the feature's name on its page, the Overview card, the Welcome card and the menu bar panel */
+"Cursor Highlight" = "游標強調";
+
+/* Cursor Highlight: one-line description under the page title and on the Welcome card */
+"Dims the screen around the pointer and shows a ripple where you click." = "調暗游標周圍的螢幕，並在你點按的位置顯示漣漪。";
+
+/* Cursor Highlight page: note shown while the Helper Tool is not installed; "General → Helper Tool" is the place in Settings */
+"Cursor Highlight requires the Helper Tool. You can install it from General → Helper Tool." = "「游標強調」需要「輔助程式」。你可以從「一般」→「輔助程式」安裝。";
+
+/* Cursor Highlight switch: dims the screen and leaves a clear circle of light around the pointer; the key keeps it apart from macOS Spotlight search */
+"Spotlight (Cursor Highlight)" = "聚光燈";
+
+/* Cursor Highlight switch: makes the dim almost black and the light circle half as big, like a flashlight in a dark room */
+"Flashlight Mode" = "手電筒模式";
+
+/* Cursor Highlight switch: draws a short animation where you click */
+"Click Ripple" = "點按漣漪";
+
+/* Spotlight slider: how dark the screen gets outside the light */
+"Dim" = "調暗程度";
+
+/* Spotlight slider: how wide the soft fade at the edge of the light is */
+"Soft Edge" = "柔邊";
+
+/* Click Ripple menu: which animation is drawn at a click */
+"Look" = "外觀";
+
+/* Click Ripple look: three rings that grow out one after another */
+"Ripple" = "漣漪";
+
+/* Click Ripple look: one ring that grows out */
+"Ring" = "圓環";
+
+/* Click Ripple look: a ring that shrinks into the click point */
+"Pulse" = "脈衝";
+
+/* Click Ripple look: a filled circle that grows out; the key keeps it apart from other Circle labels */
+"Circle (Click Ripple)" = "圓形";
+
+/* Click Ripple look: a short filled flash that grows out fast */
+"Burst" = "迸發";
+
+/* Click Ripple slider: how many times its start size the ripple grows */
+"Grow Size" = "放大倍數";
+
+/* Click Ripple slider: how solid the ripple looks; low values are see-through */
+"Opacity" = "不透明度";
+
+/* Cursor Gestures action: turns the Spotlight switch of Cursor Highlight on or off */
+"Highlight Spotlight" = "強調：聚光燈";
+
+/* Cursor Gestures action: turns the Flashlight Mode switch of Cursor Highlight on or off */
+"Highlight Flashlight" = "強調：手電筒";
+
+/* Cursor Gestures action: turns the Click Ripple switch of Cursor Highlight on or off */
+"Highlight Click Ripple" = "強調：點按漣漪";
+
+/* Settings › General switch: when on, Cursor Highlight and Cursor Trails hide while the macOS Reduce motion setting is on; use the system's own name for Reduce motion */
+"Follow Reduce Motion" = "依照「減少動態效果」";
+
+/* Note under the Follow Reduce Motion switch; "Reduce motion" is the macOS Accessibility → Display setting, use the system's own name */
+"When Reduce motion is on in System Settings, Cursor Highlight and Cursor Trails stay hidden." = "當「系統設定」中的「減少動態效果」開啟時，「游標強調」和「游標軌跡」會保持隱藏。";
+
+/* Caption under the Cursor Trails switch and on its Welcome card */
+"A trail follows the cursor as it moves and fades when it stops." = "軌跡會跟隨移動中的游標，並在游標停止時淡出。";
+
+/* Welcome, Cursor Look page: note shown while the Helper Tool is not installed */
+"Install the Helper Tool on the first page to use Cursor Trails and Cursor Highlight." = "請在第一頁安裝「輔助程式」以使用「游標軌跡」和「游標強調」。";
+
+/* Cursor Trails › Style: the trail style built from your own particle layers */
+"Custom Particles" = "自訂粒子";
+
+/* Cursor Trails › Custom Particles: name of a particle layer that has no name of its own; %lld is its place in the list */
+"Layer %lld" = "圖層 %lld";
+
+/* Cursor Trails › Custom Particles: a layer row's summary; %lld particles a second, %@ is the lifetime in seconds */
+"%lld/s · life %@ s" = "%lld/秒 · 壽命 %@ 秒";
+
+/* Cursor Trails › Custom Particles: switch that turns one particle layer on or off */
+"Enabled" = "已啟用";
+
+/* Cursor Trails › Custom Particles: slider that moves a layer sideways from the pointer */
+"Layer Offset X" = "圖層偏移 X";
+
+/* Cursor Trails › Custom Particles: slider that moves a layer up or down from the pointer */
+"Layer Offset Y" = "圖層偏移 Y";
+
+/* Cursor Trails › Custom Particles: slider, how many particles a layer makes each second */
+"Birth Rate" = "產生速率";
+
+/* Cursor Trails › Custom Particles: slider, how long each particle lives */
+"Lifetime" = "壽命";
+
+/* Cursor Trails › Custom Particles: slider, how much the lifetime varies between particles */
+"Lifetime Range" = "壽命範圍";
+
+/* Cursor Trails › Custom Particles: slider, the direction particles fly, in degrees */
+"Angle" = "角度";
+
+/* Cursor Trails › Custom Particles: slider, how wide the spread of directions is */
+"Angle Range" = "角度範圍";
+
+/* Cursor Trails › Custom Particles: slider, tilts the particles toward you or away from you */
+"Latitude" = "緯度";
+
+/* Cursor Trails › Custom Particles: slider, how much the tilt varies between particles */
+"Latitude Range" = "緯度範圍";
+
+/* Cursor Trails › Custom Particles: slider, how fast particles fly */
+"Velocity" = "速度";
+
+/* Cursor Trails › Custom Particles: slider, how much the speed varies between particles */
+"Velocity Range" = "速度範圍";
+
+/* Cursor Trails › Custom Particles: slider, pushes particles left or right over their life */
+"X Acceleration" = "X 加速度";
+
+/* Cursor Trails › Custom Particles: slider, pushes particles up or down over their life */
+"Y Acceleration" = "Y 加速度";
+
+/* Cursor Trails › Custom Particles: field for the name of an SF Symbol, for example star.fill */
+"Symbol Name" = "符號名稱";
+
+/* Cursor Trails › Custom Particles: grey note under the symbol name when no symbol has that name */
+"This Mac has no SF Symbol with this name." = "這部 Mac 沒有此名稱的 SF Symbol。";
+
+/* Cursor Trails › Custom Particles: switch; on, the layer takes its colours from the Colors card chosen on the page */
+"Use Colors Card" = "使用「顏色」卡片";
+
+/* Cursor Trails › Custom Particles: slider, how much the size varies between particles */
+"Size Range" = "大小範圍";
+
+/* Cursor Trails › Custom Particles: slider, how fast each particle turns */
+"Spin" = "旋轉";
+
+/* Cursor Trails › Custom Particles: slider, how much the turning speed varies between particles */
+"Spin Range" = "旋轉範圍";
+
+/* Cursor Trails › Custom Particles › Picture: a soft round dot */
+"Soft Dot" = "柔和圓點";
+
+/* Cursor Trails › Custom Particles › Picture: a snowflake shape */
+"Snowflake" = "雪花";
+
+/* Cursor Trails › Custom Particles › Picture: a lightning bolt shape */
+"Bolt" = "閃電";
+
+/* Cursor Trails › Custom Particles › Picture: a four-pointed twinkle shape */
+"Twinkle" = "閃爍";
+
+/* Cursor Trails › Custom Particles › Picture: draw an SF Symbol whose name you type */
+"SF Symbol" = "SF Symbol";
+
+/* Cursor Trails › Custom Particles: a slider value in seconds; %@ is the number */
+"%@ s" = "%@ 秒";
+
+/* Cursor Trails › Custom Particles: a slider value in degrees */
+"%lld°" = "%lld°";
+
+/* Cursor Trails › Custom Particles: a speed in points a second */
+"%lld pt/s" = "%lld pt/秒";
+
+/* Cursor Trails › Custom Particles: an acceleration in points a second squared */
+"%lld pt/s²" = "%lld pt/秒²";
+
+/* Cursor Trails › Custom Particles: a turning speed in degrees a second */
+"%lld°/s" = "%lld°/秒";
+
+/* Cursor Trails › Custom Particles: particles a second */
+"%lld/s" = "%lld/秒";
+
+/* Settings › General, shown only on a MacBook Neo: the switch that adds transparent space around each cursor picture */
+"Cursor Canvas Padding" = "游標畫布留白";
+
+/* Settings › General, shown only on a MacBook Neo: the note under the Cursor Canvas Padding switch */
+"Keeps custom cursors from turning back into the system pointer on MacBook Neo. It adds transparent space around the cursor artwork." = "避免自訂游標在 MacBook Neo 上變回系統游標。此功能會在游標圖案周圍加入透明空間。";
+
+/* Custom Particles style page: step 1 title (the particle layers of a style) */
+"Layers" = "圖層";
+
+/* Custom Particles style page: step 2 title (how many particles are born and how long they live) */
+"Birth" = "產生";
+
+/* Custom Particles style page: step 3 title (which way the particles fly) */
+"Direction" = "方向";
+
+/* Custom Particles style page: step 4 title (how fast the particles move) */
+"Motion" = "動態";
+
+/* Custom Particles style page: label of the menu that picks the layer being changed */
+"Layer" = "圖層";
+
+/* Cursor Trails › Custom Particles: button and page title for a new style */
+"New Style" = "新增樣式";
+
+/* Cursor Trails › Custom Particles: page title when changing a saved style */
+"Edit Style" = "編輯樣式";
+
+/* Cursor Trails › Custom Particles: name of a style the user did not name, by its place in the list */
+"Custom Style %lld" = "自訂樣式 %lld";
+
+/* Custom Particles style page: note under the Layers step title */
+"A style is made of layers. Each layer is its own kind of particle." = "樣式由圖層組成。每個圖層都是一種粒子。";
+
+/* Custom Particles style page: note under the Birth step title */
+"How many particles appear, and how long each one lives." = "出現多少粒子，以及每個粒子存在多久。";
+
+/* Custom Particles style page: note under the Direction step title */
+"Which way the particles fly when they are born." = "粒子產生時飛行的方向。";
+
+/* Custom Particles style page: note under the Motion step title */
+"How fast they move, and what pushes them on the way." = "粒子移動的速度，以及途中推動它們的力量。";
+
+/* Custom Particles style page: note under the Look step title */
+"What each particle looks like: picture, color, size, spin and fade." = "每個粒子的外觀：圖片、顏色、大小、旋轉和淡出。";
+
+/* Custom Particles style page: note under the Details step title */
+"Name the style. The name shows on its card." = "為樣式命名。名稱會顯示在其卡片上。";
+
+/* Cursor Highlight: switch for the round lens that enlarges the screen around the pointer */
+"Magnifier" = "放大鏡";
+
+/* Cursor Trails: slider for how far the pointer must move in a straight line before the trail starts */
+"Start After Moving" = "移動後開始";
+
+/* Cursor Trails: Start After Moving slider, left end, the trail starts at once */
+"At Once" = "立即";
+
+/* Cursor Trails: Start After Moving slider, right end, the pointer must move far first */
+"Far" = "遠";
+
+/* Custom Particles editor, Look step: menu for how a particle's size changes over its life */
+"Size Over Life" = "壽命期間的大小";
+
+/* Size Over Life menu item: the size stays the same */
+"Steady" = "固定";
+
+/* Size Over Life menu item: the particle grows from a quarter of its size to its full size */
+"Grow" = "變大";
+
+/* Size Over Life menu item: the particle shrinks from its full size to a quarter */
+"Shrink" = "變小";
+
+/* Size Over Life menu item: small, big in the middle of its life, small at the end */
+"Small-Big-Small" = "小-大-小";
+
+/* Size Over Life menu item: big, small in the middle of its life, big at the end */
+"Big-Small-Big" = "大-小-大";
+
+/* Custom Particles editor: grey note under Size Over Life while one of the two curves is picked */
+"The processor draws this curve, so this style does not use the graphics hardware." = "此曲線由處理器繪製，因此這個樣式不會使用圖形硬體。";
+
+/* Cursor Trails: grey note under Use Graphics Hardware while the style in use has a size curve */
+"A layer in this style uses a size curve, so the processor draws the trail." = "此樣式中有圖層使用大小曲線，因此由處理器繪製軌跡。";
+
+/* Cursor Trails: Picture menu item and row label for the user's own image; it must read differently from "Picture" */
+"Image" = "自訂影像";
+
+/* Cursor Trails: grey note under the Image row once an image is chosen */
+"The image keeps its own colors." = "影像會保留自己的顏色。";
+
+/* Cursor Trails: grey note under the Image row while no image is chosen */
+"Choose an image for this layer." = "為此圖層選擇影像。";
+
+/* Cursor Trails: menu that picks where on the cursor the trail starts */
+"Trail Starts At" = "軌跡起點";
+
+/* Cursor Trails › Trail Starts At: the cursor's click point, the same term as Edit Theme's hot spot */
+"Hot Spot" = "作用點";
+
+/* Cursor Trails › Trail Starts At: the middle of the cursor picture */
+"Cursor Center" = "游標中心";
+
+/* Cursor Trails › Trail Starts At: a point the user drags on the arrow */
+"Custom Spot" = "自訂位置";
+
+/* Cursor Trails: grey note beside the Custom Spot box */
+"Drag the dot to where the trail starts." = "將圓點拖移到軌跡開始的位置。";
+
+/* Cursor Trails: grey note under Trail Starts At while it is not Hot Spot */
+"The spot is set on the arrow. Other cursors, like the text cursor, use the same shift." = "此位置是以箭頭設定。其他游標（例如文字游標）會使用相同的偏移量。";
+
+/* Cursor Trails: grey note under Trail Starts At for the Echoes style */
+"Echoes stay on the cursor. Only the glow moves to this spot." = "殘影會停留在游標上。只有光暈會移到此位置。";
+
+/* Import Settings: title of the red alert shown before importing a file whose Cursor Gestures part has Run AppleScript, Run Shell Command, Run Shortcut or Open Link actions */
+"This file has actions that run scripts, shortcuts or commands, or open links" = "此檔案包含會執行工序指令、捷徑或指令，或打開連結的動作";
+
+/* Cursor Gestures: grey note under Link Address of the Open Link action. A name without a dot plus a port (nas:5000) must start with https. Keep both web addresses exactly as written. */
+"For a name without a dot, type https:// before it, for example https://nas:5000." = "若名稱不含點，請在前面輸入 https://，例如 https://nas:5000。";
+
+/* Right-Click Menu: Finder menu item on empty space. Moves the items you chose Cut on into this folder. */
+"Paste Here" = "貼到這裡";
+
+/* Cursor Themes: the number of themes the left list shows, at the right end of its bottom bar */
+"%lld themes" = "%lld 個主題";
+
+"MaCursor needs Screen Recording access to enlarge the screen around the pointer. Nothing is saved. Choose Allow Screen Recording, then turn on MaCursor in Privacy & Security → Screen & System Audio Recording." = "MaCursor 需要「螢幕錄影」權限，才能放大游標周圍的螢幕。不會儲存任何內容。請選擇「允許螢幕錄影」，然後在「隱私權與安全性」→「螢幕與系統錄音」中開啟 MaCursor。";
+"MaCursor needs Screen Recording access to enlarge the screen around the pointer. Nothing is saved. Choose Allow Screen Recording, then turn on MaCursor in Privacy & Security → Screen Recording." = "MaCursor 需要「螢幕錄影」權限，才能放大游標周圍的螢幕。不會儲存任何內容。請選擇「允許螢幕錄影」，然後在「隱私權與安全性」→「螢幕錄影」中開啟 MaCursor。";
