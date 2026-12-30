@@ -6,7 +6,7 @@
 
 **Browse 100+ cursor themes — click any name to download, or grab them all from the [Releases page](https://github.com/writronic/MaCursor/releases/latest).**
 
-![Themes](https://img.shields.io/badge/Themes-102-brightgreen?style=flat-square)
+![Themes](https://img.shields.io/badge/Themes-108-brightgreen?style=flat-square)
 [![Contribute a Theme](https://img.shields.io/badge/Contribute%20a%20Theme-8A2BE2?style=flat-square)](https://github.com/writronic/MaCursor/blob/main/.github/CONTRIBUTING.md#submitting-a-theme-to-the-gallery)
 
 </div>
@@ -824,3 +824,52 @@
 <img src="../docs/media/theme-screenshots/VolantesLightCursors.png" alt="VolantesLightCursors">
 
 *Created by varlesh ([GitHub](https://github.com/varlesh/volantes-cursors))*
+
+---
+
+### [Windows10](https://github.com/writronic/MaCursor/blob/main/themes/Windows10.cursor)
+
+<img src="../docs/media/theme-screenshots/Windows10.png" alt="Windows10">
+
+*Created by Microsoft; converted from [windows-ui-assets](https://github.com/bartekl1/windows-ui-assets)*
+
+---
+
+### [Windows11](https://github.com/writronic/MaCursor/blob/main/themes/Windows11.cursor)
+
+<img src="../docs/media/theme-screenshots/Windows11.png" alt="Windows11">
+
+*Created by Microsoft; converted from [windows-ui-assets](https://github.com/bartekl1/windows-ui-assets)*
+
+---
+
+### [Windows7](https://github.com/writronic/MaCursor/blob/main/themes/Windows7.cursor)
+
+<img src="../docs/media/theme-screenshots/Windows7.png" alt="Windows7">
+
+*Created by Microsoft; converted from [windows-ui-assets](https://github.com/bartekl1/windows-ui-assets)*
+
+---
+
+### [Windows8.1](https://github.com/writronic/MaCursor/blob/main/themes/Windows8.1.cursor)
+
+<img src="../docs/media/theme-screenshots/Windows8.1.png" alt="Windows8.1">
+
+*Created by Microsoft; converted from [windows-ui-assets](https://github.com/bartekl1/windows-ui-assets)*
+
+---
+
+### [WindowsVista](https://github.com/writronic/MaCursor/blob/main/themes/WindowsVista.cursor)
+
+<img src="../docs/media/theme-screenshots/WindowsVista.png" alt="WindowsVista">
+
+*Created by Microsoft; converted from [windows-ui-assets](https://github.com/bartekl1/windows-ui-assets)*
+
+---
+
+### [WindowsXP](https://github.com/writronic/MaCursor/blob/main/themes/WindowsXP.cursor)
+
+<img src="../docs/media/theme-screenshots/WindowsXP.png" alt="WindowsXP">
+
+*Created by Microsoft; converted from [windows-ui-assets](https://github.com/bartekl1/windows-ui-assets)*
+
